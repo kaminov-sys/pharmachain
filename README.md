@@ -62,21 +62,26 @@ forge test --gas-report   # gas per function (for the paper)
 | `commitPlan` | central supply (PLANNER) | auditable plans | shipments run without a plan reference |
 | `setRegistry`, `setService`, `setLogistics` | admin (multisig in production) | upgrades/wiring | unchanged |
 
-## Deployment runbook (Sepolia)
+## Deployment runbook
+
+**Local (anvil) with demo data**
 
 ```bash
-# keys stay encrypted in Foundry's keystore (never a plaintext PRIVATE_KEY)
-cast wallet import deployer --interactive
-
-export SEPOLIA_RPC_URL=<your RPC endpoint>
-export ETHERSCAN_API_KEY=<key for verification>
-export REGULATOR=<regulator address>      # optional, defaults to the deployer
-
-forge script script/Deploy.s.sol --rpc-url $SEPOLIA_RPC_URL --account deployer --broadcast --verify
+anvil --state ~/pharmachain-anvil.json &
+forge script script/DeployDemo.s.sol --rpc-url http://127.0.0.1:8545 --broadcast   --private-key 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80   # anvil's public test key
+bash frontend/scripts/wsl-dev.sh        # front end on http://localhost:5173
 ```
 
-Post-deploy check: as the regulator, call `PharmaRegistry.registerActor` for a test manufacturer, then
-`registerProduct` → `approveProduct` → `createBatch` → `qcDecision` → `safeTransferFrom` to a licensed
-pharmacy, and confirm `balanceOf` and the `BatchCreated`/`TransferSingle` events on Etherscan.
+**Sepolia (contracts + the same demo supply chain)**
+
+```bash
+cast wallet import deployer --interactive   # once: the key stays encrypted in Foundry's keystore
+cp .env.example ~/.pharmachain-sepolia.env  # RPC URL, optional ETHERSCAN_API_KEY, throwaway DEMO_MNEMONIC
+bash script/sepolia.sh check                # deployer balance, gas price, funding plan
+bash script/sepolia.sh deploy               # deploy, seed, verify; writes deployments/11155111.json
+```
+
+The deployer becomes admin and regulator and funds the nine demo actors (0.015 ETH each); about 0.3 Sepolia ETH
+covers deployment, seeding and funding. `script/Deploy.s.sol` deploys the bare contracts without demo data.
 
 Production: the `AccessManager` admin and REGULATOR should be multisigs (e.g. Safe), not the deployer key.
