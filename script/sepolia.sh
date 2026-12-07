@@ -24,9 +24,18 @@ deployer=$(cast wallet address --account "$DEPLOYER_ACCOUNT" 2>/dev/null || true
 
 echo "network     : $(cast chain-id --rpc-url "$SEPOLIA_RPC_URL") (expect 11155111)"
 echo "deployer    : $deployer  balance $(cast balance "$deployer" --ether --rpc-url "$SEPOLIA_RPC_URL") ETH"
-echo "gas price   : $(cast gas-price --rpc-url "$SEPOLIA_RPC_URL" | awk '{printf "%.3f gwei", $1/1e9}')"
+gas=$(cast gas-price --rpc-url "$SEPOLIA_RPC_URL")
+bal=$(cast balance "$deployer" --rpc-url "$SEPOLIA_RPC_URL")
+# ~28 M gas for deployment + seeding (measured on anvil), x2 safety margin on the gas price, + actor funding
+need=$(python3 -c "print(int(28_000_000 * $gas * 2 + 9 * $DEMO_FUND_WEI))")
+echo "gas price   : $(python3 -c "print(f'{$gas/1e9:.6f} gwei')")"
 echo "demo funding: 9 actors x $(cast from-wei "$DEMO_FUND_WEI") ETH"
+echo "needed      : about $(cast from-wei "$need") ETH (balance $(cast from-wei "$bal") ETH)"
+if [ -n "${ETHERSCAN_API_KEY:-}" ]; then echo "etherscan   : key set (${#ETHERSCAN_API_KEY} chars), contracts will be verified"; else echo "etherscan   : no key, verification skipped"; fi
 [ "${1:-check}" = "deploy" ] || exit 0
+if python3 -c "import sys; sys.exit(0 if $bal >= $need else 1)"; then :; else
+  echo; echo "Not enough Sepolia ETH on $deployer: fund it from a faucet, then run deploy again. Nothing was sent."; exit 1
+fi
 
 cd "$ROOT"
 verify=()
