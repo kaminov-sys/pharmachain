@@ -4,74 +4,79 @@ import type { Ev, Snapshot } from "./data";
 import { ACTOR_STATUS, ACTOR_TYPES, ORDER_STATUS, PLAN_TYPE, POLICY_TYPE, PRODUCT_STATUS, SHIPMENT_STATUS, reason, shortHash, tempC } from "./format";
 
 const ZERO = "0x0000000000000000000000000000000000000000";
+const ZERO32 = "0x" + "0".repeat(64);
 
-/** Human-readable sentence for an event; `tone` drives the colour in timelines. */
-export function describe(e: Ev, s: Snapshot): { text: ReactNode; tone: "green" | "red" | "amber" | "blue" | "grey"; icon: string } | null {
+type Tone = "green" | "red" | "amber" | "blue" | "grey";
+export interface Described { code: string; tone: Tone; text: ReactNode }
+
+/** Register entry for an event: a short code (as in a pharmacy register) and a plain sentence. */
+export function describe(e: Ev, s: Snapshot): Described | null {
   const a = e.args;
   const B = (id: bigint) => <BatchLink id={id} s={s} />;
-  const W = (x: string) => <Who s={s} a={x} link={false} />;
+  const W = (x: string) => <Who s={s} a={x} link={false} compact />;
   const P = (g: bigint) => s.products.get(g)?.name ?? String(g);
+  const r = (code: string, tone: Tone, text: ReactNode): Described => ({ code, tone, text });
   switch (e.eventName) {
     case "ActorRegistered":
-      return { icon: "🪪", tone: "blue", text: <>{W(a.account)} licensed as <b>{ACTOR_TYPES[a.actorType]}</b> (GLN {String(a.gln)})</> };
+      return r("LICENCE", "blue", <>{W(a.account)} licensed as {ACTOR_TYPES[a.actorType].toLowerCase()}, GLN {String(a.gln)}</>);
     case "RegistrationRequested":
-      return { icon: "📝", tone: "grey", text: <>{W(a.account)} requested registration as {ACTOR_TYPES[a.actorType]}</> };
+      return r("APPLICATION", "grey", <>{W(a.account)} applied for a licence as {ACTOR_TYPES[a.actorType].toLowerCase()}</>);
     case "ActorStatusChanged":
-      return { icon: "🪪", tone: a.status === 2 ? "green" : "red", text: <>{W(a.account)} is now {ACTOR_STATUS[a.status]}</> };
+      return r("LICENCE", a.status === 2 ? "green" : "red", <>{W(a.account)}: licence {ACTOR_STATUS[a.status].toLowerCase()}</>);
     case "ProductRegistered":
-      return { icon: "💊", tone: "grey", text: <>Product <b>{a.name}</b> registered by {W(a.manufacturer)}</> };
+      return r("DOSSIER", "grey", <>{a.name} filed for marketing authorisation by {W(a.manufacturer)}</>);
     case "ProductStatusChanged":
-      return { icon: "💊", tone: a.status === 2 ? "green" : "amber", text: <>{P(a.gtin)}: marketing status {PRODUCT_STATUS[a.status]}</> };
+      return r("AUTHORISATION", a.status === 2 ? "green" : "amber", <>{P(a.gtin)}: {PRODUCT_STATUS[a.status].toLowerCase()}</>);
     case "BatchCreated":
-      return { icon: "🏭", tone: "blue", text: <>Batch {B(a.batchId)} manufactured — {String(a.quantity)} units{a.serialRoot !== "0x" + "0".repeat(64) ? ", serialized" : ""}{a.imported ? ", imported" : ""}</> };
+      return r("MANUFACTURE", "blue", <>{B(a.batchId)}: {String(a.quantity)} units, held pending QC release{a.serialRoot !== ZERO32 ? ", serialised" : ""}{a.imported ? ", imported" : ""}</>);
     case "QcDecision":
-      return { icon: "🧪", tone: a.released ? "green" : "red", text: <>QC {a.released ? "released" : "rejected"} {B(a.batchId)} ({W(a.lab)})</> };
+      return r("QC", a.released ? "green" : "red", <>{B(a.batchId)} {a.released ? "released" : "rejected"} by {W(a.lab)}</>);
     case "CustomsCleared":
-      return { icon: "🛃", tone: "green", text: <>{B(a.batchId)} cleared by customs</> };
+      return r("CUSTOMS", "green", <>{B(a.batchId)} cleared for import</>);
     case "Quarantined":
-      return { icon: "⛔", tone: "red", text: <>{B(a.batchId)} quarantined — {reason(a.reason)}</> };
+      return r("QUARANTINE", "red", <>{B(a.batchId)} placed in quarantine: {reason(a.reason)}</>);
     case "Recalled":
-      return { icon: "🚨", tone: "red", text: <>RECALL of {B(a.batchId)} — {reason(a.reason)}</> };
+      return r("RECALL", "red", <>{B(a.batchId)} recalled: {reason(a.reason)}</>);
     case "TransferSingle":
       if (a.from === ZERO || a.to === ZERO) return null;
-      return { icon: "📦", tone: "grey", text: <>{String(a.value)} × {B(a.id)} moved {W(a.from)} → {W(a.to)}</> };
+      return r("CUSTODY", "grey", <>{String(a.value)} × {B(a.id)}, {W(a.from)} to {W(a.to)}</>);
     case "ConditionRecorded": {
-      const r = a.report;
-      return {
-        icon: "🌡️", tone: a.breached ? "red" : "green",
-        text: <>Storage evidence at {W(a.holder)} for {B(a.batchId)}: {tempC(r.minTempCx100)} … {tempC(r.maxTempCx100)}, excursion {r.excursionMinutes} min (TOR used {a.torUsedMinutes} min){a.breached ? " — BREACHED" : ""}</>,
-      };
+      const c = a.report;
+      return r(
+        "CONDITIONS", a.breached ? "red" : "grey",
+        <>{W(a.holder)}, {B(a.batchId)}: {tempC(c.minTempCx100)} to {tempC(c.maxTempCx100)}, {c.excursionMinutes} min out of range, budget used {a.torUsedMinutes} min{a.breached ? "; units blocked" : ""}</>,
+      );
     }
     case "ConditionBreach":
-      return { icon: "🔥", tone: "red", text: <>Condition breach at {W(a.holder)} for {B(a.batchId)} — {reason(a.reason)}</> };
+      return r("BREACH", "red", <>{B(a.batchId)} at {W(a.holder)}: {reason(a.reason).toLowerCase().replace(/_/g, " ")}</>);
     case "ConditionBreachCleared":
-      return { icon: "✅", tone: "green", text: <>Breach cleared for {W(a.holder)} on {B(a.batchId)}</> };
+      return r("CLEARED", "green", <>{B(a.batchId)} at {W(a.holder)} cleared after investigation</>);
     case "Dispensed":
-      return { icon: "🧑‍⚕️", tone: "green", text: <>Box #{String(a.serialIndex)} of {B(a.batchId)} dispensed to a patient by {W(a.dispenser)}</> };
+      return r("DISPENSE", "green", <>Unit {String(a.serialIndex)} of {B(a.batchId)} dispensed by {W(a.dispenser)}</>);
     case "DispensedBulk":
-      return { icon: "🧑‍⚕️", tone: "green", text: <>{String(a.amount)} units of {B(a.batchId)} issued by {W(a.dispenser)}</> };
+      return r("DISPENSE", "green", <>{String(a.amount)} units of {B(a.batchId)} issued by {W(a.dispenser)}</>);
     case "SerialCloneAlert":
-      return { icon: "🕵️", tone: "red", text: <>CLONE ALERT: box #{String(a.serialIndex)} of {B(a.batchId)} scanned again by {W(a.scannedBy)}</> };
+      return r("CLONE", "red", <>Unit {String(a.serialIndex)} of {B(a.batchId)} presented a second time, at {W(a.scannedBy)}</>);
     case "Destroyed":
-      return { icon: "🗑️", tone: "amber", text: <>{String(a.amount)} units of {B(a.batchId)} destroyed by {W(a.by)}</> };
+      return r("DESTRUCTION", "amber", <>{String(a.amount)} units of {B(a.batchId)} destroyed by {W(a.by)}</>);
     case "OrderPlaced":
-      return { icon: "🧾", tone: "blue", text: <>Order #{String(a.orderId)}: {W(a.buyer)} → {W(a.seller)}</> };
+      return r("ORDER", "blue", <>No. {String(a.orderId)}, {W(a.buyer)} from {W(a.seller)}</>);
     case "OrderStatusChanged":
-      return { icon: "🧾", tone: a.status === 3 || a.status === 4 ? "red" : "grey", text: <>Order #{String(a.orderId)} {ORDER_STATUS[a.status].toLowerCase()}{reason(a.reason) ? ` — ${reason(a.reason)}` : ""}</> };
+      return r("ORDER", a.status === 3 || a.status === 4 ? "red" : "grey", <>No. {String(a.orderId)} {ORDER_STATUS[a.status].toLowerCase()}{reason(a.reason) ? `: ${reason(a.reason)}` : ""}</>);
     case "ShipmentDispatched":
-      return { icon: "🚚", tone: "blue", text: <>Shipment #{String(a.shipmentId)} dispatched {W(a.from)} → {W(a.to)} with {W(a.carrier)}{a.planHash !== "0x" + "0".repeat(64) ? " (executes a committed plan)" : ""}</> };
+      return r("DISPATCH", "blue", <>Consignment {String(a.shipmentId)}, {W(a.from)} to {W(a.to)}, carrier {W(a.carrier)}{a.planHash !== ZERO32 ? ", under a committed plan" : ""}</>);
     case "ShipmentCheckpoint":
-      return { icon: "📍", tone: "grey", text: <>Shipment #{String(a.shipmentId)} checkpoint scanned at GLN {String(a.gln)}</> };
+      return r("CHECKPOINT", "grey", <>Consignment {String(a.shipmentId)} scanned at GLN {String(a.gln)}</>);
     case "ShipmentDelivered":
-      return { icon: "🤝", tone: a.custodyGap ? "red" : "green", text: <>Shipment #{String(a.shipmentId)} delivered with carrier-signed transit evidence{a.custodyGap ? " — CUSTODY GAP" : ""}</> };
+      return r("HANDOVER", a.custodyGap ? "red" : "green", <>Consignment {String(a.shipmentId)} received against the carrier's signed transit record{a.custodyGap ? "; custody gap in the cold chain" : ""}</>);
     case "ShipmentClosed":
-      return { icon: "🚚", tone: "amber", text: <>Shipment #{String(a.shipmentId)} {SHIPMENT_STATUS[a.status].toLowerCase()} — {reason(a.reason)}</> };
+      return r("CONSIGNMENT", "amber", <>Consignment {String(a.shipmentId)} {SHIPMENT_STATUS[a.status].toLowerCase()}: {reason(a.reason)}</>);
     case "PolicySet":
-      return { icon: "📐", tone: "grey", text: <>{W(a.holder)} set a {POLICY_TYPE[a.policy.policyType]} policy for {P(a.gtin)} (s={String(a.policy.reorderPoint)}, S={String(a.policy.orderUpTo)}, Q={String(a.policy.orderQuantity)})</> };
+      return r("POLICY", "grey", <>{W(a.holder)}, {P(a.gtin)}: {POLICY_TYPE[a.policy.policyType]} with s = {String(a.policy.reorderPoint)}, S = {String(a.policy.orderUpTo)}, safety stock {String(a.policy.safetyStock)}</>);
     case "ReorderSignal":
-      return { icon: "🔔", tone: "amber", text: <>Reorder signal: {W(a.holder)} at position {String(a.position)} for {P(a.gtin)} → suggest {String(a.suggestedQuantity)} units</> };
+      return r("REORDER", "amber", <>{W(a.holder)}, {P(a.gtin)}: position {String(a.position)}, suggested order {String(a.suggestedQuantity)}</>);
     case "PlanCommitted":
-      return { icon: "🗺️", tone: "blue", text: <>{PLAN_TYPE[a.planType]} plan {shortHash(a.planHash)} committed by {W(a.planner)}</> };
+      return r("PLAN", "blue", <>{PLAN_TYPE[a.planType]} plan <code>{shortHash(a.planHash)}</code> committed by {W(a.planner)}</>);
     default:
       return null;
   }

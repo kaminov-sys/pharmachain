@@ -6,7 +6,7 @@ import { useSession } from "../lib/session";
 import { actorName, useSnapshot, type BatchRow, type Snapshot } from "../lib/data";
 import { pharmaBatchAbi, pharmaLogisticsAbi, pharmaRegistryAbi } from "../generated/abis";
 import { CHAINS, chainNow, publicClientFor } from "../config";
-import { Badge, BatchLink, Card, Collapse, Empty, Field, TxButton, Who } from "../components/ui";
+import { Badge, BatchLink, Card, Collapse, Empty, Field, PageHead, TxButton, Who } from "../components/ui";
 import { BatchTable } from "./Batches";
 import { OrdersTable, ShipmentsTable } from "./Logistics";
 import { ACTOR_TYPES, CAPS, INDICATORS, PLAN_TYPE, gtin } from "../lib/format";
@@ -24,18 +24,24 @@ const nm = (s: Snapshot, a: string) => actorName(s, a) ?? `${a.slice(0, 8)}…`;
 export default function Workspace() {
   const { chainId, account } = useSession();
   const { data: s } = useSnapshot(chainId);
-  if (!s) return <Card>Loading…</Card>;
-  if (!account) return <Card title="My workspace"><Empty>Choose an account in the top-right menu (a demo actor on the local chain, or MetaMask).</Empty></Card>;
+  if (!s) return <PageHead kicker="Workspace" title="Reading the chain…" />;
+  if (!account)
+    return (
+      <PageHead kicker="Workspace" title="No account selected" lead="Choose who you are acting as in the panel on the left: a demonstration account on the local network, or your wallet on Sepolia. The workspace then shows exactly what that licence permits." />
+    );
   const me = [...s.actors.values()].find((a) => a.address.toLowerCase() === account.toLowerCase());
   if (!me) return <Onboarding s={s} />;
-  if (me.status !== 2) return <Card title="My workspace"><Empty>Your registration is {me.status === 1 ? "pending approval by the regulator" : "not active"}.</Empty></Card>;
+  if (me.status !== 2) return <PageHead kicker="Workspace" title={me.status === 1 ? "Application under review" : "Licence not active"} lead={me.status === 1 ? "The medicines authority has your application. Your workspace opens once the licence is granted." : "This licence is suspended or revoked; no operation is permitted."} />;
   const t = me.actorType;
   const myBatches = [...s.batches.values()].filter((b) => (b.holders.get(account) ?? [...b.holders.entries()].find(([a]) => a.toLowerCase() === account.toLowerCase())?.[1] ?? 0n) > 0n);
   return (
+    <>
+    <PageHead
+      kicker={`Workspace · ${ACTOR_TYPES[t]} · GLN ${String(me.gln)}`}
+      title={actorName(s, account) ?? ACTOR_TYPES[t]}
+      lead={<>Certified for: {CAPS.filter(([b]) => me.capabilities & b).map(([, n]) => n).join(", ") || "no storage activity"}. Every action below is simulated against the contracts before you sign.</>}
+    />
     <div className="grid">
-      <Card title={<>{ACTOR_TYPES[t]} workspace</>} className="span3">
-        <div className="muted">Signed in as <Who s={s} a={account} /> · GLN {String(me.gln)} · capabilities: {CAPS.filter(([b]) => me.capabilities & b).map(([, n]) => n).join(", ") || "—"}</div>
-      </Card>
       {t === 1 && <RegulatorPanel s={s} />}
       {t === 5 && <ManufacturerPanel s={s} />}
       {t === 2 && <QcPanel s={s} />}
@@ -43,7 +49,7 @@ export default function Workspace() {
       {t === 8 && <CarrierPanel s={s} me={account} />}
       {t === 7 && <PlannerPanel s={s} />}
       {HOLDERS.includes(t) && (
-        <Card title="My stock" className="span3">
+        <Card title="Stock held" className="span3">
           <BatchTable s={s} rows={myBatches} me={account} />
           {myBatches.length > 0 && <StockActions s={s} me={account} batches={myBatches} actorType={t} />}
         </Card>
@@ -54,6 +60,7 @@ export default function Workspace() {
       {t === 13 && <DisposalPanel s={s} batches={myBatches} />}
       {HOLDERS.includes(t) && <PolicyPanel s={s} me={account} batches={myBatches} />}
     </div>
+    </>
   );
 }
 
@@ -64,7 +71,7 @@ function Onboarding({ s }: { s: Snapshot }) {
   const [type, setType] = useState(9);
   const [gln, setGln] = useState("6110000000099");
   return (
-    <Card title="Request a licence">
+    <Card title="Apply for a licence">
       <p className="muted">This account is not registered. Send a registration request; the regulator approves it and certifies your storage capabilities.</p>
       <div className="form">
         <Field label="Stakeholder type">
@@ -204,10 +211,10 @@ function ManufacturerPanel({ s }: { s: Snapshot }) {
               <Field label="Shelf life (months)"><input type="number" value={months} onChange={(e) => setMonths(Number(e.target.value))} /></Field>
             </div>
             <div className="checks">
-              <label><input type="checkbox" checked={serialized} onChange={() => setSerialized(!serialized)} /> Serialize every box (GS1 serial + Merkle root on-chain)</label>
+              <label><input type="checkbox" checked={serialized} onChange={() => setSerialized(!serialized)} /> Serialise every unit (GS1 serial, Merkle root on-chain)</label>
               <label><input type="checkbox" checked={imported} onChange={() => setImported(!imported)} /> Imported (needs customs clearance)</label>
             </div>
-            <TxButton onClick={createBatch}>Mint batch (awaits QC release)</TxButton>
+            <TxButton onClick={createBatch}>Mint batch</TxButton>
             <p className="muted small">Serial numbers are {lot}/SN100001…; only their Merkle root is stored on-chain. The manifest is kept in this browser and printed on the box labels.</p>
           </>
         )}
@@ -260,7 +267,7 @@ function StockActions({ s, me, batches, actorType }: { s: Snapshot; me: Address;
   return (
     <>
       {[4, 5].includes(actorType) && (
-        <Collapse title="Direct transfer (manufacturer → distributor)">
+        <Collapse title="Direct transfer to a licensed holder">
           <div className="form">
             <Field label="Batch"><BatchSelect s={s} value={batch} onChange={setBatch} rows={batches} /></Field>
             <Field label="To"><select value={to} onChange={(e) => setTo(e.target.value)}><option value="">—</option>{holders.map((a) => <option key={a.address} value={a.address}>{nm(s, a.address)} ({ACTOR_TYPES[a.actorType]})</option>)}</select></Field>
@@ -502,7 +509,7 @@ function DispensePanel({ s, me, batches }: { s: Snapshot; me: Address; batches: 
               <Field label="Box (serial)" hint={m ? "Scanned from the box DataMatrix" : "No serial manifest available in this browser"}>
                 <select value={idx} onChange={(e) => setIdx(Number(e.target.value))}>{m?.serials.map((sn, i) => <option key={sn} value={i}>#{i} {sn}</option>)}</select>
               </Field>
-              <TxButton onClick={dispense}>Dispense box (Merkle proof; a second scan raises a clone alert)</TxButton>
+              <TxButton onClick={dispense}>Dispense unit</TxButton>
             </>
           ) : (
             <>
@@ -588,7 +595,7 @@ function PlannerPanel({ s }: { s: Snapshot }) {
       <Card title="Reorder signals across the network" className="span1">
         {signals.length === 0 ? <Empty>No signals.</Empty> : signals.map((e) => (
           <div key={`${e.txHash}${e.logIndex}`} className="small row">
-            🔔 <Who s={s} a={e.args.holder} link={false} />: {s.products.get(e.args.gtin)?.name ?? gtin(e.args.gtin)} → {String(e.args.suggestedQuantity)} units <Badge tone="amber">position {String(e.args.position)}</Badge>
+            <Who s={s} a={e.args.holder} link={false} compact />: {s.products.get(e.args.gtin)?.name ?? gtin(e.args.gtin)}, suggested {String(e.args.suggestedQuantity)} units <Badge tone="amber">position {String(e.args.position)}</Badge>
           </div>
         ))}
       </Card>

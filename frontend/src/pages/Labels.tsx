@@ -1,15 +1,30 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import QRCode from "qrcode";
+import { toSVG } from "bwip-js/browser";
 import { useSession } from "../lib/session";
 import { useSnapshot } from "../lib/data";
 import { labelUrl, manifestFor } from "../lib/manifests";
-import { Card, Empty } from "../components/ui";
+import { Empty, PageHead } from "../components/ui";
 import { date, gtin } from "../lib/format";
 
-/** Printable box labels: one QR per serialized box. The QR encodes a verify link carrying the serial and its Merkle
- *  proof, so any phone can verify the box against the chain without a manifest server. The GS1 human-readable line
- *  (01) GTIN (17) expiry (10) lot (21) serial is printed next to it, as on a real pack (EU FMD / Moroccan GS1 practice). */
+/** GS1 element string for a pack: (01) GTIN-14, (17) expiry YYMMDD, (10) lot, (21) serial — the EU FMD /
+ *  WHO-recommended data carrier content, encoded as a GS1 DataMatrix (FNC1 + GS separators). */
+export function gs1Element(gtin14: string, expiry: Date, lot: string, serial: string) {
+  const yymmdd = `${String(expiry.getFullYear()).slice(2)}${String(expiry.getMonth() + 1).padStart(2, "0")}${String(expiry.getDate()).padStart(2, "0")}`;
+  return { yymmdd, text: `(01)${gtin14}(17)${yymmdd}(10)${lot}(21)${serial}` };
+}
+
+function dataMatrixSvg(text: string): string {
+  try {
+    return toSVG({ bcid: "gs1datamatrix", text, scale: 3, paddingwidth: 0, paddingheight: 0, dontlint: true } /* demo GTINs carry no valid check digit */ as never);
+  } catch {
+    return "";
+  }
+}
+
+/** Printable unit labels: GS1 DataMatrix (what pharmacies scan) + a verification QR carrying the serial's Merkle
+ *  proof (what patients scan; verifiable without any manifest server) + the human-readable interpretation. */
 export default function Labels() {
   const { id } = useParams();
   const { chainId } = useSession();
@@ -22,28 +37,49 @@ export default function Labels() {
   useEffect(() => {
     if (!m) return;
     const origin = window.location.origin;
-    Promise.all(m.serials.map((_, i) => QRCode.toDataURL(labelUrl(origin, chainId, m, i), { margin: 1, width: 220, errorCorrectionLevel: "M" }))).then(setQrs);
+    Promise.all(m.serials.map((_, i) => QRCode.toDataURL(labelUrl(origin, chainId, m, i), { margin: 0, width: 240, errorCorrectionLevel: "M", color: { dark: "#111111", light: "#ffffff" } }))).then(setQrs);
   }, [m?.batchId, chainId]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (!s) return <Card>Loading…</Card>;
-  if (!b || !m) return <Card><Empty>No serial manifest for this batch in this browser.</Empty></Card>;
+  if (!s) return <PageHead kicker="Labels" title="Reading the chain…" />;
+  if (!b || !m) return <><PageHead kicker="Labels" title="No serial list" /><Empty>The serial list of this batch is not available in this browser.</Empty></>;
   const p = s.products.get(b.gtin);
   const exp = new Date(Number(b.labelExpiry) * 1000);
-  const yymmdd = `${String(exp.getFullYear()).slice(2)}${String(exp.getMonth() + 1).padStart(2, "0")}${String(exp.getDate()).padStart(2, "0")}`;
   return (
-    <Card title={<>Box labels · {p?.name} · lot {b.lot}</>} actions={<button className="btn" onClick={() => window.print()}>Print</button>}>
+    <>
+      <PageHead
+        kicker={`Unit labels · lot ${b.lot}`}
+        title={p?.name ?? gtin(b.gtin)}
+        lead="One label per serialised unit. The DataMatrix carries the GS1 data pharmacies scan; the QR carries the serial's Merkle proof, so any phone can verify the unit against the chain without a manifest server."
+        actions={<button className="btn primary" onClick={() => window.print()}>Print</button>}
+      />
       <div className="labels">
-        {m.serials.map((sn, i) => (
-          <div key={sn} className="label">
-            {qrs[i] ? <img src={qrs[i]} alt={`QR ${sn}`} /> : <div className="qr-ph" />}
-            <div>
-              <b>{p?.name}</b>
-              <div className="mono small">(01){gtin(b.gtin)}<br />(17){yymmdd}<br />(10){b.lot}<br />(21){sn.split("/").pop()}</div>
-              <div className="small">EXP {date(b.labelExpiry)} · box #{i}</div>
+        {m.serials.map((sn, i) => {
+          const serial = sn.split("/").pop()!;
+          const g = gs1Element(gtin(b.gtin), exp, b.lot, serial);
+          const svg = dataMatrixSvg(g.text);
+          return (
+            <div key={sn} className="label">
+              <div>
+                {svg ? <div className="dm" dangerouslySetInnerHTML={{ __html: svg }} /> : <div className="dm" />}
+                <div className="cap">GS1 DataMatrix</div>
+              </div>
+              <div>
+                <div className="pn">{p?.name}</div>
+                <div className="hri">
+                  GTIN {gtin(b.gtin)}<br />
+                  EXP {date(b.labelExpiry)}<br />
+                  LOT {b.lot}<br />
+                  SN {serial}
+                </div>
+              </div>
+              <div>
+                {qrs[i] ? <img className="qr" src={qrs[i]} alt={`verification code for ${serial}`} /> : <div className="qr" />}
+                <div className="cap">Verify</div>
+              </div>
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
-    </Card>
+    </>
   );
 }

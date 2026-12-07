@@ -17,6 +17,18 @@ export type Mode = { kind: "demo"; address: Address } | { kind: "wallet" } | { k
 
 export interface Toast { id: number; kind: "ok" | "err" | "info"; text: string; hash?: Hex }
 
+/** One entry of the transaction tray: simulate -> sign -> pending -> confirmed | failed. */
+export interface Tx {
+  id: number;
+  label: string;
+  stage: "simulating" | "signing" | "pending" | "confirmed" | "failed" | "note";
+  hash?: Hex;
+  block?: bigint;
+  gas?: bigint;
+  detail?: string;
+  at: number;
+}
+
 interface Session {
   chainId: number;
   setChainId: (id: number) => void;
@@ -28,6 +40,8 @@ interface Session {
   busy: boolean;
   toasts: Toast[];
   toast: (t: Omit<Toast, "id">) => void;
+  txs: Tx[];
+  clearTxs: () => void;
 }
 
 const Ctx = createContext<Session | null>(null);
@@ -44,6 +58,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   });
   const [busy, setBusy] = useState(false);
   const [toasts, setToasts] = useState<Toast[]>([]);
+  const [txs, setTxs] = useState<Tx[]>([]);
+  const track = useCallback((id: number, patch: Partial<Tx>) => setTxs((x) => x.map((t) => (t.id === id ? { ...t, ...patch } : t))), []);
   const wallet = useAccount();
   const { data: walletClient } = useWalletClient();
   const { switchChainAsync } = useSwitchChain();
@@ -65,6 +81,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     const id = nextToast++;
     setToasts((x) => [...x.slice(-4), { ...t, id }]);
     setTimeout(() => setToasts((x) => x.filter((y) => y.id !== id)), t.kind === "err" ? 12000 : 6000);
+    if (t.kind === "err") setTxs((x) => [{ id, label: "Notice", stage: "failed" as const, detail: t.text, at: Date.now() }, ...x].slice(0, 12));
   }, []);
 
   const signerFor = useCallback(async () => {
@@ -82,6 +99,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const write: Session["write"] = useCallback(
     async ({ address, abi, functionName, args = [], label }) => {
       setBusy(true);
+      const id = nextToast++;
+      setTxs((x) => [{ id, label, stage: "simulating" as const, at: Date.now() }, ...x].slice(0, 12));
       try {
         const signer = await signerFor();
         const pc = publicClientFor(chainId);
@@ -89,15 +108,16 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         // simulate first: reverts surface with the contract's custom error name
         const fullAbi = [...(abi as Abi), ...ALL_ERRORS.filter((e) => !(abi as Abi).some((x) => x.type === "error" && "name" in x && x.name === e.name))] as Abi;
         const { request } = await pc.simulateContract({ address, abi: fullAbi, functionName, args, account: acct } as never);
+        track(id, { stage: "signing" });
         const hash = await signer.writeContract({ ...(request as object), account: signer.account!, chain: CHAINS[chainId].chain } as never);
-        toast({ kind: "info", text: `${label}: submitted`, hash });
+        track(id, { stage: "pending", hash });
         const rcpt = await pc.waitForTransactionReceipt({ hash });
         if (rcpt.status !== "success") throw new Error("transaction reverted");
-        toast({ kind: "ok", text: `${label}: confirmed in block ${rcpt.blockNumber}`, hash });
+        track(id, { stage: "confirmed", block: rcpt.blockNumber, gas: rcpt.gasUsed });
         await qc.invalidateQueries({ queryKey: ["snapshot", chainId] });
         return true;
       } catch (e) {
-        toast({ kind: "err", text: `${label} failed — ${errorText(e)}` });
+        track(id, { stage: "failed", detail: errorText(e) });
         return false;
       } finally {
         setBusy(false);
@@ -120,8 +140,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo(
-    () => ({ chainId, setChainId, mode, setMode, account, write, signTyped, busy, toasts, toast }),
-    [chainId, mode, account, write, signTyped, busy, toasts, toast],
+    () => ({ chainId, setChainId, mode, setMode, account, write, signTyped, busy, toasts, toast, txs, clearTxs: () => setTxs([]) }),
+    [chainId, mode, account, write, signTyped, busy, toasts, toast, txs],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

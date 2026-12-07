@@ -3,12 +3,11 @@ import { useQuery } from "@tanstack/react-query";
 import type { Address } from "viem";
 import { useSession } from "../lib/session";
 import { batchEvents, useSnapshot } from "../lib/data";
-import { describe } from "../lib/describe";
 import { publicClientFor } from "../config";
 import { pharmaBatchAbi } from "../generated/abis";
-import { Badge, Card, Empty, Who } from "../components/ui";
+import { Badge, Card, Empty, Ledger, PageHead, Who } from "../components/ui";
 import { batchBadges } from "./Batches";
-import { HANDLING, SEGREGATION, STORAGE_CLASS, ago, date, flagsToList, gtin, rh, shortHash, tempC } from "../lib/format";
+import { HANDLING, SEGREGATION, STORAGE_CLASS, date, flagsToList, gtin, rh, shortHash, tempC } from "../lib/format";
 import { manifestFor } from "../lib/manifests";
 
 export default function BatchDetail() {
@@ -48,16 +47,22 @@ export default function BatchDetail() {
     },
   });
 
-  if (!s) return <Card>Loading…</Card>;
-  if (!b) return <Card>Unknown batch.</Card>;
+  if (!s) return <PageHead kicker="Batch" title="Reading the chain…" />;
+  if (!b) return <PageHead kicker="Batch" title="Unknown batch" lead="No batch with this identifier was minted on this network." />;
   const p = s.products.get(b.gtin);
   const pr = p?.profile;
   const evs = batchEvents(s, id);
 
   return (
+    <>
+    <PageHead
+      kicker={`Batch · GTIN ${gtin(b.gtin)} · lot ${b.lot}`}
+      title={p?.name ?? gtin(b.gtin)}
+      lead={<span className="tags">{batchBadges(b)}</span>}
+      actions={manifest && <Link className="btn" to={`/labels/${id}`}>Print unit labels</Link>}
+    />
     <div className="grid">
-      <Card title={<>{p?.name ?? gtin(b.gtin)} · lot <code>{b.lot}</code></>} className="span2" actions={manifest && <Link className="btn" to={`/labels/${id}`}>Print box labels</Link>}>
-        <div className="badges">{batchBadges(b)}</div>
+      <Card title="Batch record" className="span2">
         <dl className="kv">
           <dt>GTIN</dt><dd>{gtin(b.gtin)}</dd>
           <dt>Batch token id</dt><dd><code title={id.toString()}>{shortHash("0x" + id.toString(16).padStart(64, "0"))}</code> (ERC-1155, keccak(GTIN, lot))</dd>
@@ -85,7 +90,7 @@ export default function BatchDetail() {
         ) : <Empty>—</Empty>}
       </Card>
 
-      <Card title="Who holds it now" className="span3">
+      <Card title="Current holders" className="span3">
         {holders.length === 0 ? <Empty>No units left in the chain.</Empty> : (
           <table>
             <thead><tr><th>Holder</th><th className="r">Units</th><th className="r">Available</th><th>Condition</th><th className="r">Excursion used</th><th>Effective expiry</th></tr></thead>
@@ -98,9 +103,9 @@ export default function BatchDetail() {
                     <td><Who s={s} a={a as Address} /></td>
                     <td className="r">{v.toString()}</td>
                     <td className="r">{h ? h.avail.toString() : "…"}</td>
-                    <td>{h ? (h.cond.breached ? <Badge tone="red">Breached</Badge> : <Badge tone="green">OK</Badge>) : "…"}</td>
+                    <td>{h ? (h.cond.breached ? <Badge tone="red">Blocked</Badge> : <Badge tone="green">Within limits</Badge>) : "…"}</td>
                     <td className="r">{h ? `${h.cond.torUsedMinutes} / ${pr?.torBudgetMinutes ?? "?"} min` : "…"}</td>
-                    <td>{h ? <>{date(h.exp)} {shortened && <Badge tone="amber">shortened by excursions</Badge>}</> : "…"}</td>
+                    <td>{h ? <>{date(h.exp)} {shortened && <Badge tone="amber">reduced by excursions</Badge>}</> : "…"}</td>
                   </tr>
                 );
               })}
@@ -110,13 +115,13 @@ export default function BatchDetail() {
       </Card>
 
       {manifest && (
-        <Card title={`Serialized boxes (${manifest.serials.length})`} className="span3">
+        <Card title={`Serialised units · ${manifest.serials.length}`} className="span3">
           <div className="serials">
             {manifest.serials.map((sn, i) => {
               const done = serialState.data?.[i];
               return (
                 <Link key={sn} to={`/verify?b=${id}&i=${i}&s=${encodeURIComponent(sn)}`} className={`serial ${done ? "done" : ""}`} title={done ? "dispensed to a patient" : "in the supply chain"}>
-                  <b>#{i}</b> {sn.split("/").pop()} <span>{done ? "dispensed" : "in chain"}</span>
+                  <b>{String(i).padStart(2, "0")}</b> {sn.split("/").pop()} <span>{done ? "dispensed" : "in supply chain"}</span>
                 </Link>
               );
             })}
@@ -124,20 +129,10 @@ export default function BatchDetail() {
         </Card>
       )}
 
-      <Card title="Full trace (on-chain events)" className="span3">
-        <ul className="timeline">
-          {evs.map((e) => {
-            const d = describe(e, s);
-            if (!d) return null;
-            return (
-              <li key={`${e.txHash}-${e.logIndex}`} className={d.tone}>
-                <span className="ic">{d.icon}</span>
-                <div>{d.text}<div className="muted small">{date(e.time, true)} · {ago(e.time)} · tx <code>{shortHash(e.txHash)}</code></div></div>
-              </li>
-            );
-          })}
-        </ul>
+      <Card title="Chain of custody and evidence" className="span3">
+        <Ledger s={s} events={evs} time="date" />
       </Card>
     </div>
+    </>
   );
 }

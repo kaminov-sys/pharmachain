@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { BrowserMultiFormatReader, type IScannerControls } from "@zxing/browser";
 
-/** Camera scanner (QR + GS1 DataMatrix via ZXing) and NFC reader (Web NFC, Android Chrome).
- *  Calls onResult with the decoded text (verify URL, GS1 element string, or NDEF text/URL record). */
+/** Camera scanner (QR and GS1 DataMatrix through ZXing) and NFC reader (Web NFC, Chrome on Android). */
 export default function Scanner({ onResult }: { onResult: (text: string) => void }) {
   const video = useRef<HTMLVideoElement>(null);
   const [err, setErr] = useState("");
@@ -11,8 +10,7 @@ export default function Scanner({ onResult }: { onResult: (text: string) => void
   useEffect(() => {
     let controls: IScannerControls | undefined;
     let stopped = false;
-    const reader = new BrowserMultiFormatReader();
-    reader
+    new BrowserMultiFormatReader()
       .decodeFromVideoDevice(undefined, video.current!, (result, _e, c) => {
         if (result && !stopped) {
           stopped = true;
@@ -24,7 +22,7 @@ export default function Scanner({ onResult }: { onResult: (text: string) => void
         controls = c;
         if (stopped) c.stop();
       })
-      .catch((e: Error) => setErr(e.name === "NotAllowedError" ? "Camera permission denied." : `Camera unavailable: ${e.message}`));
+      .catch((e: Error) => setErr(e.name === "NotAllowedError" ? "Camera access was refused. Allow it in the browser, or type the code instead." : `No camera available (${e.message}).`));
     return () => {
       stopped = true;
       controls?.stop();
@@ -33,14 +31,14 @@ export default function Scanner({ onResult }: { onResult: (text: string) => void
 
   const readNfc = async () => {
     try {
-      // Web NFC: NDEF tags written by PharmaChain carry the verify URL (URL record) or a GS1 string (text record).
+      // PharmaChain NFC tags carry the verification URL (URL record) or the GS1 element string (text record).
       const NDEF = (window as unknown as { NDEFReader: new () => { scan: () => Promise<void>; onreading: (ev: { message: { records: { recordType: string; data: DataView; encoding?: string }[] } }) => void } }).NDEFReader;
       const r = new NDEF();
       await r.scan();
       setNfc("listening");
       r.onreading = (ev) => {
         for (const rec of ev.message.records) {
-          if (rec.recordType === "url" || rec.recordType === "text" || rec.recordType === "absolute-url") {
+          if (["url", "text", "absolute-url"].includes(rec.recordType)) {
             onResult(new TextDecoder(rec.encoding || "utf-8").decode(rec.data));
             return;
           }
@@ -53,13 +51,17 @@ export default function Scanner({ onResult }: { onResult: (text: string) => void
 
   return (
     <div className="scanner">
-      <video ref={video} muted playsInline />
-      <div className="scanner-side">
-        <p className="small">Point the camera at the QR code or GS1 DataMatrix on the box.</p>
+      <div className="viewport">
+        <video ref={video} muted playsInline />
+        <div className="reticle" />
+      </div>
+      <div>
+        <h3>Scanner</h3>
+        <p className="small">Frame the square code on the pack. Both the verification QR and the GS1 DataMatrix are read.</p>
         {nfc === "unsupported" ? (
-          <p className="muted small">NFC reading needs Chrome on Android (Web NFC). On other devices, scan the printed code.</p>
+          <p className="small muted">NFC reading requires Chrome on Android (Web NFC). On this device, scan the printed code.</p>
         ) : (
-          <button className="btn" onClick={readNfc} disabled={nfc === "listening"}>{nfc === "listening" ? "Hold the tag near the phone…" : "📶 Read NFC tag"}</button>
+          <button className="btn" onClick={readNfc} disabled={nfc === "listening"}>{nfc === "listening" ? "Hold the pack against the phone…" : "Read an NFC tag"}</button>
         )}
         {err && <p className="err small">{err}</p>}
       </div>
