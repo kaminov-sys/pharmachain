@@ -4,6 +4,8 @@ pragma solidity ^0.8.26;
 import {AccessManager} from "@openzeppelin/contracts/access/manager/AccessManager.sol";
 import {PharmaRegistry} from "../src/PharmaRegistry.sol";
 import {PharmaBatch} from "../src/PharmaBatch.sol";
+import {PharmaLogistics} from "../src/PharmaLogistics.sol";
+import {IPharmaBatch} from "../src/interfaces/IPharmaBatch.sol";
 import {IPharmaRegistry} from "../src/interfaces/IPharmaRegistry.sol";
 import {PharmaRoles} from "../src/PharmaTypes.sol";
 
@@ -14,15 +16,20 @@ library PharmaSetup {
         AccessManager manager;
         PharmaRegistry registry;
         PharmaBatch batch;
+        PharmaLogistics logistics;
     }
 
     bytes32 internal constant SERVICE_BATCH = keccak256("PHARMA_BATCH");
     bytes32 internal constant SERVICE_ACCESS_MANAGER = keccak256("PHARMA_ACCESS_MANAGER");
+    bytes32 internal constant SERVICE_LOGISTICS = keccak256("PHARMA_LOGISTICS");
 
     function deploy(address admin) internal returns (Deployment memory d) {
         d.manager = new AccessManager(admin);
         d.registry = new PharmaRegistry(address(d.manager));
         d.batch = new PharmaBatch(address(d.manager), IPharmaRegistry(address(d.registry)));
+        d.logistics = new PharmaLogistics(
+            address(d.manager), IPharmaRegistry(address(d.registry)), IPharmaBatch(address(d.batch))
+        );
     }
 
     /// @param regulator account receiving the REGULATOR and QUALITY roles
@@ -36,11 +43,14 @@ library PharmaSetup {
         m.labelRole(PharmaRoles.CUSTOMS, "CUSTOMS");
         m.labelRole(PharmaRoles.DISPENSER, "DISPENSER");
         m.labelRole(PharmaRoles.DISPOSAL, "DISPOSAL");
+        m.labelRole(PharmaRoles.PLANNER, "PLANNER");
+        m.labelRole(PharmaRoles.LOGISTICS, "LOGISTICS");
 
         // Regulator powers (granted before role administration moves to the registry).
         m.grantRole(PharmaRoles.REGULATOR, regulator, 0);
         m.grantRole(PharmaRoles.QUALITY, regulator, 0);
         m.grantRole(PharmaRoles.REGISTRAR, address(d.registry), 0);
+        m.grantRole(PharmaRoles.LOGISTICS, address(d.logistics), 0); // contract role, admin-managed
 
         // Operational roles can only be granted/revoked by the registry, i.e. through licensing.
         m.setRoleAdmin(PharmaRoles.MANUFACTURER, PharmaRoles.REGISTRAR);
@@ -48,12 +58,16 @@ library PharmaSetup {
         m.setRoleAdmin(PharmaRoles.CUSTOMS, PharmaRoles.REGISTRAR);
         m.setRoleAdmin(PharmaRoles.DISPENSER, PharmaRoles.REGISTRAR);
         m.setRoleAdmin(PharmaRoles.DISPOSAL, PharmaRoles.REGISTRAR);
+        m.setRoleAdmin(PharmaRoles.PLANNER, PharmaRoles.REGISTRAR);
 
         _configureRegistry(m, d.registry);
         _configureBatch(m, d.batch);
+        _configureLogistics(m, d.logistics);
+        d.batch.setLogistics(address(d.logistics));
 
         d.registry.setService(SERVICE_BATCH, address(d.batch));
         d.registry.setService(SERVICE_ACCESS_MANAGER, address(m));
+        d.registry.setService(SERVICE_LOGISTICS, address(d.logistics));
     }
 
     function _configureRegistry(AccessManager m, PharmaRegistry r) private {
@@ -103,6 +117,19 @@ library PharmaSetup {
         bytes4[] memory dsp = new bytes4[](1);
         dsp[0] = PharmaBatch.destroy.selector;
         m.setTargetFunctionRole(address(b), dsp, PharmaRoles.DISPOSAL);
-        // setRegistry stays ADMIN-only.
+
+        bytes4[] memory lg = new bytes4[](4);
+        lg[0] = PharmaBatch.reserve.selector;
+        lg[1] = PharmaBatch.release.selector;
+        lg[2] = PharmaBatch.logisticsTransfer.selector;
+        lg[3] = PharmaBatch.recordTransitCondition.selector;
+        m.setTargetFunctionRole(address(b), lg, PharmaRoles.LOGISTICS);
+        // setRegistry and setLogistics stay ADMIN-only.
+    }
+
+    function _configureLogistics(AccessManager m, PharmaLogistics l) private {
+        bytes4[] memory pl = new bytes4[](1);
+        pl[0] = PharmaLogistics.commitPlan.selector;
+        m.setTargetFunctionRole(address(l), pl, PharmaRoles.PLANNER);
     }
 }

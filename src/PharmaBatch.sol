@@ -39,6 +39,11 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
     mapping(uint256 batchId => mapping(address holder => HolderCondition)) private _conditions;
     mapping(uint256 batchId => mapping(uint256 word => uint256 bits)) private _dispensedBitmap;
 
+    /// @notice PharmaLogistics contract: may move reserved units at delivery and record transit conditions.
+    address public logistics;
+    /// @notice Units reserved for an in-transit shipment (still owned by the sender, not spendable).
+    mapping(uint256 batchId => mapping(address holder => uint256)) public reservedOf;
+
     /// @notice Mass-balance counters: totalSupply(id) == minted - dispensed - destroyed.
     mapping(uint256 batchId => uint256) public mintedOf;
     mapping(uint256 batchId => uint256) public dispensedOf;
@@ -71,6 +76,9 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
     event ModuleAdded(address indexed module);
     event ModuleRemoved(address indexed module);
     event RegistryChanged(address indexed registry);
+    event LogisticsChanged(address indexed logistics);
+    event Reserved(uint256 indexed batchId, address indexed holder, uint256 amount);
+    event ReservationReleased(uint256 indexed batchId, address indexed holder, uint256 amount);
 
     error TransferNotCompliant(uint256 batchId, bytes32 reason);
     error NotActive(address account);
@@ -92,6 +100,7 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
     error TooManyModules();
     error ModuleNotFound(address module);
     error ZeroAddress();
+    error InsufficientAvailable(uint256 batchId, address holder);
 
     constructor(address initialAuthority, IPharmaRegistry registry_) ERC1155("") AccessManaged(initialAuthority) {
         if (address(registry_) == address(0)) revert ZeroAddress();
@@ -148,11 +157,11 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
     }
 
     /// @notice QC laboratory releases or rejects a created (or quarantined) batch.
-    function qcDecision(uint256 batchId, bool release, bytes32 certificateHash) external restricted onlyActive {
+    function qcDecision(uint256 batchId, bool passed, bytes32 certificateHash) external restricted onlyActive {
         Batch storage b = _existing(batchId);
         if (b.state != BatchState.Created && b.state != BatchState.Quarantined) revert InvalidState(batchId, b.state);
-        b.state = release ? BatchState.Released : BatchState.Rejected;
-        emit QcDecision(batchId, msg.sender, release, certificateHash);
+        b.state = passed ? BatchState.Released : BatchState.Rejected;
+        emit QcDecision(batchId, msg.sender, passed, certificateHash);
     }
 
     /// @notice Block a released batch everywhere pending investigation.
@@ -189,29 +198,23 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
     function recordCondition(uint256 batchId, ConditionReport calldata report) external onlyActive {
         Batch storage b = _existing(batchId);
         if (balanceOf(msg.sender, batchId) == 0) revert NotHolder(batchId, msg.sender);
-        if (report.periodEnd < report.periodStart || report.periodEnd > block.timestamp) revert InvalidReport("PERIOD");
-        if (report.minTempCx100 > report.maxTempCx100) revert InvalidReport("TEMP_ORDER");
-        if (report.maxRhBp > 10_000) revert InvalidReport("RH");
-
+        _validateReport(report);
         HolderCondition storage c = _conditions[batchId][msg.sender];
         if (report.periodStart < c.lastReportEnd) revert InvalidReport("OVERLAP");
-
-        StorageProfile memory profile = registry.storageProfileOf(b.gtin);
-        bytes32 reason = _evaluate(profile, report);
-
-        uint256 tor = uint256(c.torUsedMinutes) + report.excursionMinutes;
-        if (tor > type(uint32).max) tor = type(uint32).max;
-        // forge-lint: disable-next-line(unsafe-typecast) -- capped at type(uint32).max just above
-        c.torUsedMinutes = uint32(tor);
         c.lastReportEnd = report.periodEnd;
-        if (reason == bytes32(0) && report.excursionMinutes > 0 && tor > profile.torBudgetMinutes) {
-            reason = "TOR_BUDGET";
-        }
-        if (reason != bytes32(0) && !c.breached) {
-            c.breached = true;
-            emit ConditionBreach(batchId, msg.sender, reason);
-        }
-        emit ConditionRecorded(batchId, msg.sender, report, c.torUsedMinutes, c.breached);
+        _applyCondition(batchId, b.gtin, msg.sender, report, bytes32(0));
+    }
+
+    /// @notice Transit evidence handed over at delivery (carrier-signed NFC logger dump + indicators), applied to the
+    ///         receiver's units by PharmaLogistics after the custody transfer.
+    /// @param custodyGap true when the evidence does not cover the whole custody window of a cold-chain product
+    function recordTransitCondition(uint256 batchId, address holder, ConditionReport calldata report, bool custodyGap)
+        external
+        restricted
+    {
+        Batch storage b = _existing(batchId);
+        _validateReport(report);
+        _applyCondition(batchId, b.gtin, holder, report, custodyGap ? bytes32("CUSTODY_GAP") : bytes32(0));
     }
 
     /// @notice Quality decision after investigation (e.g. lab test) that a holder's units remain usable.
@@ -298,6 +301,37 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
     }
 
     // ---------------------------------------------------------------------
+    // Logistics hooks (PharmaLogistics only)
+    // ---------------------------------------------------------------------
+
+    /// @notice Reserve a holder's units for a dispatched shipment so they cannot be spent twice.
+    function reserve(address holder, uint256 batchId, uint256 amount) external restricted {
+        _existing(batchId);
+        uint256 reserved = reservedOf[batchId][holder];
+        if (balanceOf(holder, batchId) < reserved + amount) revert InsufficientAvailable(batchId, holder);
+        reservedOf[batchId][holder] = reserved + amount;
+        emit Reserved(batchId, holder, amount);
+    }
+
+    /// @notice Release a reservation (shipment rejected or cancelled).
+    function release(address holder, uint256 batchId, uint256 amount) external restricted {
+        reservedOf[batchId][holder] -= amount;
+        emit ReservationReleased(batchId, holder, amount);
+    }
+
+    /// @notice Delivery: move reserved units to the receiver. The full compliance engine still applies.
+    function logisticsTransfer(address from, address to, uint256 batchId, uint256 amount) external restricted {
+        reservedOf[batchId][from] -= amount;
+        emit ReservationReleased(batchId, from, amount);
+        _safeTransferFrom(from, to, batchId, amount, "");
+    }
+
+    function setLogistics(address newLogistics) external restricted {
+        logistics = newLogistics;
+        emit LogisticsChanged(newLogistics);
+    }
+
+    // ---------------------------------------------------------------------
     // Compliance administration (regulator)
     // ---------------------------------------------------------------------
 
@@ -340,6 +374,15 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
         return _batches[batchId];
     }
 
+    function gtinOf(uint256 batchId) external view returns (uint64) {
+        return _batches[batchId].gtin;
+    }
+
+    /// @notice Units a holder can spend now (balance minus in-transit reservations).
+    function availableOf(address holder, uint256 batchId) external view returns (uint256) {
+        return balanceOf(holder, batchId) - reservedOf[batchId][holder];
+    }
+
     function conditionOf(uint256 batchId, address holder) external view returns (HolderCondition memory) {
         return _conditions[batchId][holder];
     }
@@ -376,6 +419,14 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
 
     function _update(address from, address to, uint256[] memory ids, uint256[] memory values) internal override {
         bool isTransfer = from != address(0) && to != address(0);
+        // Reserved (in-transit) units can only be moved by PharmaLogistics at delivery.
+        if (from != address(0) && _msgSender() != logistics) {
+            for (uint256 i; i < ids.length; ++i) {
+                if (balanceOf(from, ids[i]) < values[i] + reservedOf[ids[i]][from]) {
+                    revert InsufficientAvailable(ids[i], from);
+                }
+            }
+        }
         if (isTransfer) {
             for (uint256 i; i < ids.length; ++i) {
                 (bool ok, bytes32 reason) = _checkTransfer(_msgSender(), from, to, ids[i], values[i]);
@@ -442,6 +493,38 @@ contract PharmaBatch is ERC1155Supply, AccessManaged {
         if (b.state != BatchState.Released) revert NotDispensable(batchId, "NOT_RELEASED");
         if (_conditions[batchId][holder].breached) revert NotDispensable(batchId, "CONDITION_BREACH");
         if (effectiveExpiry(batchId, holder) <= block.timestamp) revert NotDispensable(batchId, "EXPIRED");
+    }
+
+    function _validateReport(ConditionReport calldata report) internal view {
+        if (report.periodEnd < report.periodStart || report.periodEnd > block.timestamp) revert InvalidReport("PERIOD");
+        if (report.minTempCx100 > report.maxTempCx100) revert InvalidReport("TEMP_ORDER");
+        if (report.maxRhBp > 10_000) revert InvalidReport("RH");
+    }
+
+    /// @dev Evaluate a report against the product profile, consume the excursion budget, flag breaches.
+    function _applyCondition(
+        uint256 batchId,
+        uint64 gtin,
+        address holder,
+        ConditionReport calldata report,
+        bytes32 forcedReason
+    ) internal {
+        HolderCondition storage c = _conditions[batchId][holder];
+        StorageProfile memory profile = registry.storageProfileOf(gtin);
+        bytes32 reason = forcedReason != bytes32(0) ? forcedReason : _evaluate(profile, report);
+
+        uint256 tor = uint256(c.torUsedMinutes) + report.excursionMinutes;
+        if (tor > type(uint32).max) tor = type(uint32).max;
+        // forge-lint: disable-next-line(unsafe-typecast) -- capped at type(uint32).max just above
+        c.torUsedMinutes = uint32(tor);
+        if (reason == bytes32(0) && report.excursionMinutes > 0 && tor > profile.torBudgetMinutes) {
+            reason = "TOR_BUDGET";
+        }
+        if (reason != bytes32(0) && !c.breached) {
+            c.breached = true;
+            emit ConditionBreach(batchId, holder, reason);
+        }
+        emit ConditionRecorded(batchId, holder, report, c.torUsedMinutes, c.breached);
     }
 
     function _evaluate(StorageProfile memory p, ConditionReport calldata r) internal pure returns (bytes32) {

@@ -16,6 +16,8 @@ library PharmaRoles {
     uint64 internal constant CUSTOMS = 5; // clear imported batches
     uint64 internal constant DISPENSER = 6; // hospital and community pharmacies
     uint64 internal constant DISPOSAL = 7; // destruction contractors
+    uint64 internal constant PLANNER = 8; // central supply / optimizer service: commits replenishment & routing plans
+    uint64 internal constant LOGISTICS = 9; // held by the PharmaLogistics contract (reserve, deliver, transit conditions)
     uint64 internal constant NONE = type(uint64).max - 1; // sentinel: actor type needs no operational role
 }
 
@@ -206,4 +208,111 @@ library Flags {
     uint256 internal constant RULE_CAPABILITY = 1 << 4;
     uint256 internal constant RULE_CUSTOMS = 1 << 5;
     uint256 internal constant ALL_RULES = (1 << 6) - 1;
+}
+
+// ---------------------------------------------------------------------------
+// Logistics (PharmaLogistics)
+// ---------------------------------------------------------------------------
+
+enum OrderStatus {
+    None,
+    Placed,
+    Accepted,
+    Rejected,
+    Cancelled,
+    Fulfilled
+}
+
+enum ShipmentStatus {
+    None,
+    InTransit,
+    Delivered,
+    Rejected,
+    Cancelled
+}
+
+/// @dev Inventory control policies (ARCHITECTURE.md section 6.2); parameters are computed off-chain by the optimizer.
+enum PolicyType {
+    None,
+    ContinuousReviewSQ, // (s, Q): when position <= s order n*Q
+    MinMaxSS, // (s, S): when position <= s order up to S
+    PeriodicReviewRS, // (R, S): every R days order up to S
+    Newsvendor, // single-period quantity Q (epidemic / seasonal stock)
+    LotSizingPlan // quantity Q from a dynamic lot-sizing plan (Wagner-Whitin, Silver-Meal, ...)
+}
+
+enum PlanType {
+    None,
+    Replenishment,
+    Routing,
+    Transshipment,
+    Allocation
+}
+
+struct OrderLine {
+    uint64 gtin;
+    uint64 quantity;
+    uint64 shipped; // dispatched (in transit or delivered)
+    uint64 delivered;
+}
+
+struct Order {
+    address buyer;
+    address seller;
+    OrderStatus status;
+    uint64 createdAt;
+    uint64 deliverBy;
+    bytes32 termsHash; // price, SLA, tender reference (off-chain document hash)
+}
+
+struct ShipmentItem {
+    uint256 batchId;
+    uint64 gtin;
+    uint64 amount;
+}
+
+struct Shipment {
+    address from;
+    address to;
+    address carrier;
+    ShipmentStatus status;
+    uint64 dispatchedAt;
+    uint64 closedAt;
+    uint32 checkpoints;
+    uint256 orderId; // 0 = no order
+    bytes32 sscc; // GS1 SSCC of the logistic unit (pallet / case)
+    bytes32 planHash; // committed routing/replenishment plan this shipment executes (0 = none)
+}
+
+struct DispatchItem {
+    uint256 batchId;
+    uint64 amount;
+}
+
+struct DispatchInput {
+    address to;
+    address carrier;
+    uint256 orderId;
+    bytes32 sscc;
+    bytes32 planHash;
+    DispatchItem[] items;
+}
+
+struct InventoryPolicy {
+    PolicyType policyType;
+    uint64 reorderPoint; // s
+    uint64 orderUpTo; // S
+    uint64 orderQuantity; // Q
+    uint32 reviewPeriodDays; // R
+    uint32 leadTimeDays;
+    uint64 safetyStock;
+    bytes32 modelHash; // which model + parameters produced this policy (for audit / the paper)
+}
+
+struct Plan {
+    address planner;
+    PlanType planType;
+    uint64 validFrom;
+    uint64 validTo;
+    string uri; // full plan (routes, quantities) off-chain
 }

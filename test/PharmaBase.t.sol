@@ -6,6 +6,7 @@ import {AccessManager} from "@openzeppelin/contracts/access/manager/AccessManage
 import {PharmaSetup} from "../script/PharmaSetup.sol";
 import {PharmaRegistry} from "../src/PharmaRegistry.sol";
 import {PharmaBatch} from "../src/PharmaBatch.sol";
+import {PharmaLogistics} from "../src/PharmaLogistics.sol";
 import {
     ActorType,
     StorageClass,
@@ -22,6 +23,7 @@ abstract contract PharmaBase is Test {
     AccessManager internal manager;
     PharmaRegistry internal registry;
     PharmaBatch internal batch;
+    PharmaLogistics internal logistics;
 
     address internal admin;
     address internal regulator = makeAddr("regulator");
@@ -34,6 +36,10 @@ abstract contract PharmaBase is Test {
     address internal careUnit = makeAddr("careUnit"); // only room-temperature storage
     address internal disposal = makeAddr("disposal");
     address internal outsider = makeAddr("outsider"); // never licensed
+    address internal centralSupply = makeAddr("centralSupply"); // Division of Supply: planner
+    address internal coldCarrier; // refrigerated fleet (signs handovers)
+    uint256 internal coldCarrierKey;
+    address internal roomCarrier = makeAddr("roomCarrier"); // ambient fleet only
 
     uint64 internal constant GTIN_INSULIN = 3_400_000_000_017;
     uint64 internal constant GTIN_PARACETAMOL = 3_400_000_000_024;
@@ -63,6 +69,8 @@ abstract contract PharmaBase is Test {
         manager = d.manager;
         registry = d.registry;
         batch = d.batch;
+        logistics = d.logistics;
+        (coldCarrier, coldCarrierKey) = makeAddrAndKey("coldCarrier");
 
         vm.startPrank(regulator);
         registry.registerActor(regulator, ActorType.Regulator, 6_110_000_000_001, 0, licenceExpiry, "");
@@ -74,6 +82,11 @@ abstract contract PharmaBase is Test {
         registry.registerActor(pharmacy, ActorType.Pharmacy, 6_110_000_000_007, CAPS_FULL, licenceExpiry, "");
         registry.registerActor(careUnit, ActorType.CareUnit, 6_110_000_000_008, Flags.CAP_CONTROLLED_ROOM, licenceExpiry, "");
         registry.registerActor(disposal, ActorType.Disposal, 6_110_000_000_009, 0, licenceExpiry, "");
+        registry.registerActor(centralSupply, ActorType.CentralSupply, 6_110_000_000_010, CAPS_FULL, licenceExpiry, "");
+        registry.registerActor(coldCarrier, ActorType.Carrier, 6_110_000_000_011, CAPS_FULL, licenceExpiry, "");
+        registry.registerActor(
+            roomCarrier, ActorType.Carrier, 6_110_000_000_012, Flags.CAP_CONTROLLED_ROOM | Flags.CAP_HUMIDITY_CONTROL, licenceExpiry, ""
+        );
         vm.stopPrank();
 
         vm.startPrank(manufacturer);

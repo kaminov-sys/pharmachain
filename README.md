@@ -1,4 +1,4 @@
-# PharmaChain — phase 1 (core contracts)
+# PharmaChain — Ethereum contracts (phases 1–2)
 
 Ethereum/Solidity contracts for a pharmaceutical supply chain: licensed actors, a product catalog with
 full storage profiles, and tokenized medicine batches whose every transfer passes a compliance engine.
@@ -11,6 +11,7 @@ Design: [`../docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).
 | OpenZeppelin `AccessManager` | Roles and per-function permissions (REGULATOR, REGISTRAR, MANUFACTURER, QUALITY, CUSTOMS, DISPENSER, DISPOSAL) |
 | `src/PharmaRegistry.sol` | Actors (type, GLN, status, licence expiry, certified storage capabilities), onboarding requests, product catalog with storage profiles, service directory. Activating/suspending an actor grants/revokes its operational role automatically. |
 | `src/PharmaBatch.sol` | ERC-1155 batch tokens (id = hash(GTIN, lot)); QC release, quarantine, customs, recall; compliance engine on every transfer (licences, state, recall, expiry, storage breach, receiver capabilities, customs, pluggable modules); storage-condition reports with time-out-of-range budget and dynamic expiry; serial Merkle root + one-time dispense bitmap with clone alerts; bulk dispensing; certified destruction; mass-balance counters. |
+| `src/PharmaLogistics.sol` | Orders (non-transferable ERC-721 receipts), shipments: dispatch reserves units at the sender, the receiver accepts delivery with the carrier's EIP-712-signed transit evidence (NFC logger + indicators), custody moves through the compliance engine and transit conditions apply to the receiver; cold-chain evidence gaps become breaches; carrier capability checks; checkpoints; inventory policies ((s,Q), (s,S), (R,S), newsvendor, lot-sizing) with reorder signals from the inventory position (available + inbound); committed optimization plans (hash) referenced by shipments. |
 | `src/PharmaTypes.sol` | Enums, structs, role ids, bit flags (capabilities, handling, indicators, rules). |
 | `script/PharmaSetup.sol` | Deploy + wire roles (shared by tests and the deploy script). |
 | `script/Deploy.s.sol` | Deployment script. |
@@ -50,7 +51,16 @@ forge test --gas-report   # gas per function (for the paper)
 | `dispense` / `dispenseBulk` | pharmacy / hospital pharmacy (DISPENSER) | serves patients | stock stays in pharmacy |
 | `destroy` | disposal contractor | paid service, certificate | stock waits at disposal |
 | `setRuleMask`, `addModule`, `removeModule` | regulator | policy changes | current rules stay |
-| `setRegistry`, `setService` | admin (multisig in production) | upgrades/wiring | unchanged |
+| `placeOrder` / `cancelOrder` | buyer (any licensed actor) | needs stock | no order |
+| `acceptOrder` / `rejectOrder` | seller | wants the sale | order stays placed |
+| `dispatch` | sender | ships an order | units stay available at sender |
+| `checkpoint` | carrier | proof of route (SLA, disputes) | only dispatch/delivery points known |
+| `deliver` | receiver (with carrier signature) | takes custody of the goods | units stay reserved; sender may cancel |
+| `rejectDelivery` / `cancelShipment` | receiver / sender | refuse goods / abort | reservation stays (receiver or sender can always close it) |
+| `setPolicy` | holder | automated replenishment | no reorder signals |
+| `signalReorder` | holder or central supply | triggers replenishment | planner relies on off-chain indexer |
+| `commitPlan` | central supply (PLANNER) | auditable plans | shipments run without a plan reference |
+| `setRegistry`, `setService`, `setLogistics` | admin (multisig in production) | upgrades/wiring | unchanged |
 
 ## Deployment runbook (Sepolia)
 

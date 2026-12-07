@@ -260,6 +260,7 @@ contract PharmaRegistry is AccessManaged, IPharmaRegistry {
         if (t == ActorType.Customs) return PharmaRoles.CUSTOMS;
         if (t == ActorType.HospitalPharmacy || t == ActorType.Pharmacy) return PharmaRoles.DISPENSER;
         if (t == ActorType.Disposal) return PharmaRoles.DISPOSAL;
+        if (t == ActorType.CentralSupply) return PharmaRoles.PLANNER;
         return PharmaRoles.NONE; // regulator roles are granted by the admin, others only need an active licence
     }
 
