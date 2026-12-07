@@ -1,0 +1,17 @@
+ PharmaInvariantTest invariants (runs: 128, calls: 8192, reverts: 0)
+
+╭---------------+----------+-------+---------+----------╮
+| Contract      | Selector | Calls | Reverts | Discards |
++=======================================================+
+| PharmaHandler | destroy  | 2047  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| PharmaHandler | dispense | 1974  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| PharmaHandler | report   | 2070  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| PharmaHandler | transfer | 2101  | 0       | 0        |
+╰---------------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 2.38s (2.37s CPU time)
+
+Ran 1 test suite in 2.41s (2.38s CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)
