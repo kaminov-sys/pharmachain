@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+pulp>=3,<4   # PuLP 4 replaced the LpVariable API; HiGHS is used through PuLP 3
+highspy>=1.7
+pycryptodome>=3.20  # keccak256 (Ethereum hash) for plan commitments
+pytest>=8

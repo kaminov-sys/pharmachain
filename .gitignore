@@ -2,3 +2,6 @@ out/
 cache/
 broadcast/*/31337/
 .env
+__pycache__/
+*.pyc
+.pytest_cache/
