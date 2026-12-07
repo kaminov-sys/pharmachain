@@ -1,0 +1,554 @@
+{
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu": "Intel(R) Core(TM) Ultra 5 235U",
+    "logical_cpus": 14,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "pulp": "3.3.2"
+  },
+  "quick": false,
+  "workers": 6,
+  "location": {
+    "instances": 18,
+    "all_milp_optimal": true,
+    "milp_runtime_sgm_s": 23.758668411817887,
+    "milp_runtime_max_s": 83.57325596200002,
+    "summary": [
+      {
+        "algorithm": "Greedy-DROP",
+        "mean_gap_pct": 6.288,
+        "max_gap_pct": 15.3,
+        "mean_bound_gap_pct": NaN,
+        "sgm_runtime_s": 0.426,
+        "optimal_hits": 1
+      },
+      {
+        "algorithm": "LP relaxation",
+        "mean_gap_pct": NaN,
+        "max_gap_pct": NaN,
+        "mean_bound_gap_pct": 2.443,
+        "sgm_runtime_s": NaN,
+        "optimal_hits": 0
+      },
+      {
+        "algorithm": "Lagrangian heuristic",
+        "mean_gap_pct": 0.835,
+        "max_gap_pct": 3.776,
+        "mean_bound_gap_pct": 1.938,
+        "sgm_runtime_s": 22.797,
+        "optimal_hits": 5
+      },
+      {
+        "algorithm": "MILP (HiGHS)",
+        "mean_gap_pct": 0.0,
+        "max_gap_pct": 0.0,
+        "mean_bound_gap_pct": 0.006,
+        "sgm_runtime_s": 23.759,
+        "optimal_hits": 18
+      },
+      {
+        "algorithm": "VNS + GAP",
+        "mean_gap_pct": 1.228,
+        "max_gap_pct": 7.848,
+        "mean_bound_gap_pct": NaN,
+        "sgm_runtime_s": 20.776,
+        "optimal_hits": 2
+      }
+    ],
+    "pairwise": {
+      "Lagrangian heuristic vs VNS + GAP": {
+        "wilcoxon_p": 0.522613525390625,
+        "wins": 11,
+        "losses": 7,
+        "ties": 0
+      },
+      "Lagrangian heuristic vs Greedy-DROP": {
+        "wilcoxon_p": 0.00025177001953125,
+        "wins": 16,
+        "losses": 2,
+        "ties": 0
+      },
+      "VNS + GAP vs Greedy-DROP": {
+        "wilcoxon_p": 0.00021335227413779985,
+        "wins": 17,
+        "losses": 0,
+        "ties": 1
+      }
+    },
+    "mean_gap_by_capacity_ratio": {
+      "2": {
+        "Greedy-DROP": 8.772,
+        "LP relaxation": NaN,
+        "Lagrangian heuristic": 0.386,
+        "MILP (HiGHS)": 0.0,
+        "VNS + GAP": 2.796
+      },
+      "3": {
+        "Greedy-DROP": 7.846,
+        "LP relaxation": NaN,
+        "Lagrangian heuristic": 1.229,
+        "MILP (HiGHS)": 0.0,
+        "VNS + GAP": 0.708
+      },
+      "5": {
+        "Greedy-DROP": 2.245,
+        "LP relaxation": NaN,
+        "Lagrangian heuristic": 0.891,
+        "MILP (HiGHS)": 0.0,
+        "VNS + GAP": 0.178
+      }
+    },
+    "set_covering": [
+      {
+        "max_transit_min": 90,
+        "exact_hubs": 13,
+        "exact_fixed_cost": 2145527.3564274907,
+        "status": "Optimal",
+        "greedy_hubs": 14,
+        "greedy_fixed_cost": 2289279.7571177483,
+        "greedy_gap_pct": 6.700096377685862
+      },
+      {
+        "max_transit_min": 120,
+        "exact_hubs": 12,
+        "exact_fixed_cost": 2059397.868135956,
+        "status": "Optimal",
+        "greedy_hubs": 13,
+        "greedy_fixed_cost": 2080694.3852158552,
+        "greedy_gap_pct": 1.0341137771097832
+      },
+      {
+        "max_transit_min": 180,
+        "exact_hubs": 9,
+        "exact_fixed_cost": 1474837.0720339022,
+        "status": "Optimal",
+        "greedy_hubs": 10,
+        "greedy_fixed_cost": 1618292.418712675,
+        "greedy_gap_pct": 9.726860641015628
+      },
+      {
+        "max_transit_min": 240,
+        "exact_hubs": 7,
+        "exact_fixed_cost": 1046860.4502940249,
+        "status": "Optimal",
+        "greedy_hubs": 7,
+        "greedy_fixed_cost": 1046860.4502940249,
+        "greedy_gap_pct": 0.0
+      }
+    ],
+    "pmedian": [
+      {
+        "p": 1,
+        "avg_km_per_litre": 363.21406277853544,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 1311.8717000978315
+      },
+      {
+        "p": 2,
+        "avg_km_per_litre": 252.54260616291128,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 912.5418591559637
+      },
+      {
+        "p": 3,
+        "avg_km_per_litre": 199.33846779316315,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 465.62985488906
+      },
+      {
+        "p": 4,
+        "avg_km_per_litre": 155.60409746089195,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 342.0452456155417
+      },
+      {
+        "p": 5,
+        "avg_km_per_litre": 126.97662359964869,
+        "teitz_bart_gap_pct": 1.8920134931395447,
+        "max_transit_min": 342.0452456155417
+      },
+      {
+        "p": 6,
+        "avg_km_per_litre": 103.45212573460407,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 273.7711338266102
+      },
+      {
+        "p": 7,
+        "avg_km_per_litre": 86.81108277193472,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 273.7711338266102
+      },
+      {
+        "p": 8,
+        "avg_km_per_litre": 73.08400749734271,
+        "teitz_bart_gap_pct": 0.0,
+        "max_transit_min": 265.59972564512327
+      }
+    ],
+    "invalid_solutions": 0,
+    "study_runtime_s": 556.213749077
+  },
+  "echelon": {
+    "by_policy": {
+      "L0=7 | Decoupled (S=0 everywhere)": {
+        "ss_cost_per_day": 309.3612,
+        "sim_holding_per_day": 324.9069,
+        "mean_fill": 0.9554,
+        "min_fill": 0.9208,
+        "late_upstream": 0.0194
+      },
+      "L0=7 | GSM optimal": {
+        "ss_cost_per_day": 306.4594,
+        "sim_holding_per_day": 323.1781,
+        "mean_fill": 0.9556,
+        "min_fill": 0.9208,
+        "late_upstream": 0.0186
+      },
+      "L0=7 | Leaves only (pass-through upstream)": {
+        "ss_cost_per_day": 437.4518,
+        "sim_holding_per_day": 458.4817,
+        "mean_fill": 0.9639,
+        "min_fill": 0.9361,
+        "late_upstream": 0.0
+      },
+      "L0=30 | Decoupled (S=0 everywhere)": {
+        "ss_cost_per_day": 390.2889,
+        "sim_holding_per_day": 440.3711,
+        "mean_fill": 0.9496,
+        "min_fill": 0.8923,
+        "late_upstream": 0.0336
+      },
+      "L0=30 | GSM optimal": {
+        "ss_cost_per_day": 388.9206,
+        "sim_holding_per_day": 439.1523,
+        "mean_fill": 0.9513,
+        "min_fill": 0.8923,
+        "late_upstream": 0.0329
+      },
+      "L0=30 | Leaves only (pass-through upstream)": {
+        "ss_cost_per_day": 769.0832,
+        "sim_holding_per_day": 834.3327,
+        "mean_fill": 0.9611,
+        "min_fill": 0.8963,
+        "late_upstream": 0.0
+      },
+      "L0=60 | Decoupled (S=0 everywhere)": {
+        "ss_cost_per_day": 455.1328,
+        "sim_holding_per_day": 554.0298,
+        "mean_fill": 0.948,
+        "min_fill": 0.8666,
+        "late_upstream": 0.0296
+      },
+      "L0=60 | GSM optimal": {
+        "ss_cost_per_day": 453.7645,
+        "sim_holding_per_day": 552.8109,
+        "mean_fill": 0.9498,
+        "min_fill": 0.8666,
+        "late_upstream": 0.0289
+      },
+      "L0=60 | Leaves only (pass-through upstream)": {
+        "ss_cost_per_day": 1055.1734,
+        "sim_holding_per_day": 1180.9604,
+        "mean_fill": 0.9664,
+        "min_fill": 0.9279,
+        "late_upstream": 0.0
+      }
+    },
+    "products_where_optimum_differs_from_decoupled": 8,
+    "study_runtime_s": 5.5826312329999155
+  },
+  "irp": {
+    "summary": {
+      "open | ALNS matheuristic": {
+        "instances": 7,
+        "mean_gap_to_best_pct": 1.367,
+        "max_gap_to_best_pct": 2.86,
+        "mean_gap_to_milp_bound_pct": 14.514,
+        "all_valid": true,
+        "mean_runtime_s": 27.367
+      },
+      "open | MILP (HiGHS)": {
+        "instances": 7,
+        "mean_gap_to_best_pct": Infinity,
+        "max_gap_to_best_pct": Infinity,
+        "mean_gap_to_milp_bound_pct": 16.017,
+        "all_valid": false,
+        "mean_runtime_s": 604.386
+      },
+      "open | RWN": {
+        "instances": 7,
+        "mean_gap_to_best_pct": 67.019,
+        "max_gap_to_best_pct": 74.504,
+        "mean_gap_to_milp_bound_pct": 48.113,
+        "all_valid": true,
+        "mean_runtime_s": 0.096
+      },
+      "proven optimal | ALNS matheuristic": {
+        "instances": 11,
+        "mean_gap_to_best_pct": 0.848,
+        "max_gap_to_best_pct": 4.78,
+        "mean_gap_to_milp_bound_pct": 0.816,
+        "all_valid": true,
+        "mean_runtime_s": 10.009
+      },
+      "proven optimal | MILP (HiGHS)": {
+        "instances": 11,
+        "mean_gap_to_best_pct": 0.0,
+        "max_gap_to_best_pct": 0.0,
+        "mean_gap_to_milp_bound_pct": 0.002,
+        "all_valid": true,
+        "mean_runtime_s": 37.15
+      },
+      "proven optimal | RWN": {
+        "instances": 11,
+        "mean_gap_to_best_pct": 58.611,
+        "max_gap_to_best_pct": 81.47,
+        "mean_gap_to_milp_bound_pct": 36.262,
+        "all_valid": true,
+        "mean_runtime_s": 0.0
+      }
+    },
+    "proven_optimal_instances": 11,
+    "instances": 18,
+    "alns_saving_vs_rwn_pct": {
+      "mean": 37.10456303795501,
+      "min": 24.853806504467357,
+      "max": 44.89455892177813
+    },
+    "wilcoxon_alns_vs_rwn_p": 7.62939453125e-06,
+    "network": {
+      "instance": "irp-Casablanca",
+      "customers": 14,
+      "RWN_cost": 1693.723459700581,
+      "ALNS_cost": 1145.365743853855,
+      "saving_pct": 32.37587061252996,
+      "RWN_routes": 2,
+      "ALNS_routes": 1,
+      "valid": true
+    },
+    "study_runtime_s": 1433.192261143
+  },
+  "stochastic": {
+    "instance": "preposition-measles-rubella-s0",
+    "regions": 4,
+    "sites": 40,
+    "N": 300,
+    "N_test": 5000,
+    "RP": 135365.82652209903,
+    "EEV": 195003.9496071446,
+    "WS": 31195.719900141623,
+    "VSS": 59638.123085045576,
+    "VSS_pct_of_RP": 44.05700066058357,
+    "EVPI": 104170.10662195741,
+    "EVPI_pct_of_RP": 76.95450860705321,
+    "rp_solve_s": 4.2651512899997215,
+    "policies": [
+      {
+        "policy": "EV (mean scenario)",
+        "units_prepositioned": 6624.5270243998175,
+        "oos_expected": 166624.9798097032,
+        "oos_ci95": 10275.864070307029,
+        "oos_cvar95": 1541211.1815647387,
+        "oos_worst": 3563180.7822699705,
+        "fill_rate": 0.960978004365745,
+        "expected_unmet": 255.77439282663613
+      },
+      {
+        "policy": "RP risk-neutral",
+        "units_prepositioned": 9102.849589041096,
+        "oos_expected": 121014.18522673011,
+        "oos_ci95": 3444.7571062892803,
+        "oos_cvar95": 462321.6618330318,
+        "oos_worst": 2401762.1018519453,
+        "fill_rate": 0.9939745563054894,
+        "expected_unmet": 39.49449989486603
+      },
+      {
+        "policy": "mean-CVaR95 lambda=0.25",
+        "units_prepositioned": 11074.207919243201,
+        "oos_expected": 158870.64531846752,
+        "oos_ci95": 1255.2278216879404,
+        "oos_cvar95": 221781.48333167558,
+        "oos_worst": 1488753.9494574023,
+        "fill_rate": 0.9992193126543404,
+        "expected_unmet": 5.117109685908667
+      },
+      {
+        "policy": "mean-CVaR95 lambda=0.5",
+        "units_prepositioned": 11094.440229958112,
+        "oos_expected": 159267.96070744377,
+        "oos_ci95": 1243.7735604516793,
+        "oos_cvar95": 221138.79222652692,
+        "oos_worst": 1479191.8489907833,
+        "fill_rate": 0.999241888080123,
+        "expected_unmet": 4.969136325537795
+      },
+      {
+        "policy": "mean-CVaR95 lambda=0.75",
+        "units_prepositioned": 11728.198834490513,
+        "oos_expected": 172776.12351781176,
+        "oos_ci95": 987.8131657495668,
+        "oos_cvar95": 215951.19000497003,
+        "oos_worst": 1177719.0567252603,
+        "fill_rate": 0.9996786795855036,
+        "expected_unmet": 2.106133543012981
+      },
+      {
+        "policy": "mean-CVaR95 lambda=1.0",
+        "units_prepositioned": 12650.388766197033,
+        "oos_expected": 196405.78996151482,
+        "oos_ci95": 842.9152302020552,
+        "oos_cvar95": 229578.06476258833,
+        "oos_worst": 740877.7447000778,
+        "fill_rate": 0.999904801082181,
+        "expected_unmet": 0.6239928278173187
+      },
+      {
+        "policy": "min-max (robust)",
+        "units_prepositioned": 12628.419234181081,
+        "oos_expected": 195819.80896953348,
+        "oos_ci95": 844.4889858220351,
+        "oos_cvar95": 229186.23409619354,
+        "oos_worst": 751108.6647527135,
+        "fill_rate": 0.9999014493198215,
+        "expected_unmet": 0.6459623598332699
+      }
+    ],
+    "saa_bounds": {
+      "N": 100,
+      "M": 10,
+      "N_eval": 4000,
+      "lower_bound": 118335.18062261496,
+      "lower_bound_hw95": 10355.309264916115,
+      "upper_bound": 123999.71104166534,
+      "upper_bound_hw95": 4164.271859706399,
+      "gap_pct": 4.568180338055008,
+      "best_x": [
+        1807.5799999999997,
+        3169.1600000000008,
+        2513.29,
+        1739.52
+      ]
+    },
+    "study_runtime_s": 169.4373754369999
+  },
+  "pareto": {
+    "by_method": {
+      "NSGA-II": {
+        "points": 8.0,
+        "hv": 0.6422,
+        "igd": 0.2006,
+        "eps": 0.2764,
+        "runtime_s": 60.2279
+      },
+      "epsilon-constraint (MILP)": {
+        "points": 8.0,
+        "hv": 0.8393,
+        "igd": 0.0,
+        "eps": 0.0,
+        "runtime_s": 389.5843
+      }
+    },
+    "fronts": {
+      "cflp-n33-m64-r3-s2": [
+        [
+          2579890.559595,
+          436044.262279
+        ],
+        [
+          2592781.482624,
+          427761.145259
+        ],
+        [
+          2600965.469609,
+          416451.707816
+        ],
+        [
+          2648066.039458,
+          414117.265868
+        ],
+        [
+          2679948.72975,
+          408035.850465
+        ],
+        [
+          2761744.606829,
+          399866.414277
+        ],
+        [
+          2810716.689677,
+          393673.411831
+        ],
+        [
+          2831252.531961,
+          385184.265911
+        ]
+      ],
+      "cflp-n33-m64-r3-s4": [
+        [
+          2572703.316246,
+          428859.4561
+        ],
+        [
+          2583213.100196,
+          421594.743611
+        ],
+        [
+          2602284.391515,
+          415523.393029
+        ],
+        [
+          2628991.873789,
+          397117.49348
+        ],
+        [
+          2637520.435263,
+          389119.994605
+        ],
+        [
+          2638251.470938,
+          384439.738167
+        ],
+        [
+          2643087.358911,
+          378275.93891
+        ],
+        [
+          2806110.444447,
+          375312.57642
+        ]
+      ]
+    },
+    "study_runtime_s": 766.5060803689998
+  },
+  "packing": {
+    "FFD": {
+      "mean_gap_pct": 5.3536432987046325,
+      "max_gap_pct": 71.42857142857143,
+      "optimal_share": 0.76
+    },
+    "FFD+downsize": {
+      "mean_gap_pct": 0.19061942959001782,
+      "max_gap_pct": 25.49019607843137,
+      "optimal_share": 0.99
+    },
+    "MILP": {
+      "all_optimal": true,
+      "mean_s": 0.14028898444000107,
+      "max_s": 30.028413804999673,
+      "mean_gap_to_continuous_bound_pct": 18.786552011610965
+    },
+    "cost_by_transit": {
+      "6": 203.75,
+      "20": 214.2,
+      "40": 332.55,
+      "80": 398.4
+    },
+    "orders": 400,
+    "study_runtime_s": 56.34369498600017
+  }
+}

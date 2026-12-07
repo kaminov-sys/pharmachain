@@ -12,16 +12,24 @@ Off-chain decision models for the pharmaceutical supply chain. Results feed the 
 | `pharmaopt/routing/` | Heterogeneous-fleet VRP with time windows and cold-chain constraints (refrigerated vs ambient vehicles, cold-exposure cost). Evaluator with latest-feasible-departure scheduling; independent validator; constructors (Solomon insertion, Clarke-Wright, nearest neighbour); granular local search (relocate, swap, Or-opt, 2-opt, 2-opt*, fleet-mix, route split); metaheuristics **SA, Tabu, VNS, ILS, ALNS, memetic GA, MAX-MIN ACO** (SA and Tabu with adaptive penalties); exact 3-index MILP (HiGHS). |
 | `pharmaopt/transshipment.py` | MILP for lateral transshipment of near-expiry stock (waste vs transport, fixed cost, minimum lot, storage-class restrictions). |
 | `pharmaopt/chain.py` | Canonical JSON + keccak256 plan hashes, model hashes, `cast` commands for `commitPlan` / `setPolicy`. |
-| `pharmaopt/benchmark.py` | Computational study for the paper (see below). |
+| `pharmaopt/benchmark.py` | Computational study for the paper, phase 3 (see below). |
+| `pharmaopt/location.py` | Cold-hub network design: CFLP with single sourcing (MILP; Lagrangian relaxation with exact knapsack DP on rounded-down weights, so the bound stays valid; Lagrangian heuristic; VNS over hub sets with an exact GAP step; greedy DROP), UFLP, p-median (MILP + Teitz-Bart), set covering on cold-transit time (MILP + Chvátal greedy). |
+| `pharmaopt/multiechelon.py` | Guaranteed-service safety-stock placement on the tree central → regional → sites: exact DP over service times, decoupled and leaves-only baselines, daily simulation of the GSM operating rule. |
+| `pharmaopt/irp.py` | Inventory routing (maximum-level policy, multi-vehicle): single-commodity-flow MILP, ALNS matheuristic over visit days (just-in-time quantities, cached savings + 2-opt routing, LP polish of quantities), replenish-when-needed baseline, independent validator. |
+| `pharmaopt/stochastic.py` | Two-stage prepositioning of a vital cold-chain product under outbreak and cold-chain-failure scenarios: SAA extensive form (HiGHS), EV/WS → VSS/EVPI, mean-CVaR and min-max variants, out-of-sample evaluation, Mak-Morton-Wood bounds. |
+| `pharmaopt/multiobjective.py` | Cost vs CO₂ cold-hub design: augmented ε-constraint (exact front) vs NSGA-II; hypervolume, IGD, additive ε. |
+| `pharmaopt/packing.py` | Validated insulated shippers (hold time ≥ transit × 1.25): variable-sized bin packing by FFD, FFD + downsizing, exact MILP; continuous and L2 bounds. |
+| `pharmaopt/benchmark4.py` | Computational study, phase 3b (network models) → `results/phase4/`. |
 
 ## Run (inside WSL Ubuntu; Windows Smart App Control blocks unsigned native wheels)
 
 ```bash
 python3 -m venv ~/pharmaopt-venv && ~/pharmaopt-venv/bin/pip install -r requirements.txt
 cd "/mnt/c/Pharma Dapp/pharmachain/optimizer"
-~/pharmaopt-venv/bin/python -m pytest -q                       # 39 tests
+~/pharmaopt-venv/bin/python -m pytest -q                       # 55 tests
 ~/pharmaopt-venv/bin/python -m pharmaopt.benchmark --quick       # smoke run
 ~/pharmaopt-venv/bin/python -m pharmaopt.benchmark --seeds 5 --workers 6 --out ../results/phase3
+~/pharmaopt-venv/bin/python -m pharmaopt.benchmark4 --workers 6 --out ../results/phase4   # ~50 min
 ```
 
 ## Validation built into the code
