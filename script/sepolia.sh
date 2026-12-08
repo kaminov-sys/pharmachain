@@ -4,6 +4,7 @@
 #   bash script/sepolia.sh check     # balances, fees, pending transactions — sends nothing
 #   bash script/sepolia.sh unstick   # replace transactions stuck with a too-low fee (self-transfers of 0 ETH)
 #   bash script/sepolia.sh deploy    # deploy + seed + (optional) Etherscan verification
+#   bash script/sepolia.sh resume    # continue an interrupted deploy from where it stopped (same transactions)
 #
 # Keys: the deployer key lives only in Foundry's encrypted keystore; forge/cast ask for its password.
 # Demo actors are throwaway testnet accounts derived from DEMO_MNEMONIC in ~/.pharmachain-sepolia.env.
@@ -61,7 +62,16 @@ case "$cmd" in
     echo "Done. Now run: bash script/sepolia.sh deploy"
     exit 0 ;;
   deploy) ;;
-  *) echo "usage: sepolia.sh check|unstick|deploy"; exit 1 ;;
+  resume)
+    # Public load-balanced RPCs sometimes answer with a stale nonce right after a transaction
+    # ("provider nonce is still behind expected nonce"); resuming re-sends only what is missing.
+    cd "$ROOT"
+    verify=()
+    [ -n "${ETHERSCAN_API_KEY:-}" ] && verify=(--verify --etherscan-api-key "$ETHERSCAN_API_KEY")
+    forge script script/DeployDemo.s.sol --rpc-url "$R" --account "$DEPLOYER_ACCOUNT" --sender "$deployer"       --broadcast --slow --resume --with-gas-price "${GAS_MAX_GWEI}gwei" --priority-gas-price "${GAS_PRIORITY_GWEI}gwei" "${verify[@]}"
+    echo "deployment file: $ROOT/deployments/11155111.json — restart the front end to pick it up"
+    exit 0 ;;
+  *) echo "usage: sepolia.sh check|unstick|deploy|resume"; exit 1 ;;
 esac
 
 if [ "$pending" -gt "$latest" ]; then
