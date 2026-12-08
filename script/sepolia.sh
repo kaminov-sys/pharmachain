@@ -11,6 +11,7 @@
 # Fees: Sepolia's base fee swings by orders of magnitude within minutes (15 -> 442 wei observed). Fees estimated
 # at simulation time then get stuck, so transactions are sent with a fixed cap: GAS_MAX_GWEI (default 2) and tip
 # GAS_PRIORITY_GWEI (default 0.5). You only pay base fee + tip, so the cap costs nothing extra.
+# --start-fresh archives the record of an interrupted run (its transactions were replaced by `unstick`).
 set -euo pipefail
 export PATH="$HOME/.foundry/bin:$PATH"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -74,5 +75,5 @@ cd "$ROOT"
 verify=()
 [ -n "${ETHERSCAN_API_KEY:-}" ] && verify=(--verify --etherscan-api-key "$ETHERSCAN_API_KEY")
 forge script script/DeployDemo.s.sol --rpc-url "$R" --account "$DEPLOYER_ACCOUNT" --sender "$deployer" \
-  --broadcast --slow --with-gas-price "${GAS_MAX_GWEI}gwei" --priority-gas-price "${GAS_PRIORITY_GWEI}gwei" "${verify[@]}"
+  --broadcast --slow --start-fresh --with-gas-price "${GAS_MAX_GWEI}gwei" --priority-gas-price "${GAS_PRIORITY_GWEI}gwei" "${verify[@]}"
 echo "deployment file: $ROOT/deployments/11155111.json — restart the front end to pick it up"
