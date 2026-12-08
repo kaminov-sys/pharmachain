@@ -69,6 +69,7 @@ case "$cmd" in
     verify=()
     [ -n "${ETHERSCAN_API_KEY:-}" ] && verify=(--verify --etherscan-api-key "$ETHERSCAN_API_KEY")
     forge script script/DeployDemo.s.sol --rpc-url "$R" --account "$DEPLOYER_ACCOUNT" --sender "$deployer"       --broadcast --slow --resume --with-gas-price "${GAS_MAX_GWEI}gwei" --priority-gas-price "${GAS_PRIORITY_GWEI}gwei" "${verify[@]}"
+    python3 "$ROOT/script/sync-deployment.py" 11155111   # resume re-simulates: take addresses from the broadcast
     echo "deployment file: $ROOT/deployments/11155111.json — restart the front end to pick it up"
     exit 0 ;;
   *) echo "usage: sepolia.sh check|unstick|deploy|resume"; exit 1 ;;
@@ -86,4 +87,5 @@ verify=()
 [ -n "${ETHERSCAN_API_KEY:-}" ] && verify=(--verify --etherscan-api-key "$ETHERSCAN_API_KEY")
 forge script script/DeployDemo.s.sol --rpc-url "$R" --account "$DEPLOYER_ACCOUNT" --sender "$deployer" \
   --broadcast --slow --start-fresh --with-gas-price "${GAS_MAX_GWEI}gwei" --priority-gas-price "${GAS_PRIORITY_GWEI}gwei" "${verify[@]}"
+python3 "$ROOT/script/sync-deployment.py" 11155111
 echo "deployment file: $ROOT/deployments/11155111.json — restart the front end to pick it up"

@@ -5,3 +5,4 @@ broadcast/*/31337/
 __pycache__/
 *.pyc
 .pytest_cache/
+broadcast/*/*/run-[0-9]*.json
