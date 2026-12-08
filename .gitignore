@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 .pytest_cache/
 broadcast/*/*/run-[0-9]*.json
+broadcast/*/*/run-latest.[0-9]*.json
+broadcast/*/*/*.lock
