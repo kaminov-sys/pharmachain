@@ -1,0 +1,19 @@
+{
+  "createCalls": 8,
+  "createGasTotal": 2001052,
+  "createStateGasTotal": 0,
+  "days": 90,
+  "dispenseCalls": 6837,
+  "dispenseGasMax": 146110,
+  "dispenseGasTotal": 760293965,
+  "dispenseStateGasTotal": 0,
+  "peakDayBoxes": 162,
+  "peakDayGas": 18013847,
+  "recallCalls": 1788,
+  "recallEvents": 362,
+  "recallGasTotal": 77730144,
+  "recallStateGasTotal": 0,
+  "reportCalls": 96,
+  "reportGasTotal": 5823552,
+  "reportStateGasTotal": 0
+}

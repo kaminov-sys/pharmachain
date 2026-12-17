@@ -176,18 +176,28 @@ def _route_len(D, r) -> float:
 
 
 def _two_opt(D, r: list[int]) -> list[int]:
+    """2-opt on one route. Valid for asymmetric matrices (real road networks): a reversal reverses the
+    direction of the inner arcs, so each move is accepted only if the true route length decreases,
+    which also guarantees termination."""
     if len(r) < 3:
         return r
     path = [0] + r + [0]
+
+    def length(p):
+        return sum(D[a][b] for a, b in zip(p, p[1:]))
+
+    cur = length(path)
     improved = True
     while improved:
         improved = False
         for i in range(1, len(path) - 2):
             for j in range(i + 1, len(path) - 1):
                 a, b, c, d = path[i - 1], path[i], path[j], path[j + 1]
-                if D[a][c] + D[b][d] < D[a][b] + D[c][d] - 1e-9:
-                    path[i:j + 1] = path[i:j + 1][::-1]
-                    improved = True
+                if D[a][c] + D[b][d] < D[a][b] + D[c][d] - 1e-9:  # cheap screen (exact when D is symmetric)
+                    cand = path[:i] + path[i:j + 1][::-1] + path[j + 1:]
+                    lc = length(cand)
+                    if lc < cur - 1e-9:
+                        path, cur, improved = cand, lc, True
     return path[1:-1]
 
 

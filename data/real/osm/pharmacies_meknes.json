@@ -1,0 +1,4215 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1020287915,
+  "lat": 33.8923247,
+  "lon": -5.5477680,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "3",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Bir Anzarene شارع بئر أنزران",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bounoua صيدلية بونوا",
+    "operator": "BENOUNA NAJOUA",
+    "phone": "+212 5 35 60 47 74"
+  }
+},
+{
+  "type": "node",
+  "id": 1104883203,
+  "lat": 33.8930667,
+  "lon": -5.5562267,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Watanya الصيدلية الوطنية"
+  }
+},
+{
+  "type": "node",
+  "id": 3142055038,
+  "lat": 33.8861691,
+  "lon": -5.5785565,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50012",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Salam صيدلية رياض السلام"
+  }
+},
+{
+  "type": "node",
+  "id": 3142055039,
+  "lat": 33.8846509,
+  "lon": -5.5737053,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Diour Salam صيدلية ديور السلام"
+  }
+},
+{
+  "type": "node",
+  "id": 3142378757,
+  "lat": 33.8820011,
+  "lon": -5.5682182,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "78",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Abdelkrim Al Khattabi شارع عبد الكريم الخطابي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Saada صيدلية السعادة"
+  }
+},
+{
+  "type": "node",
+  "id": 3142380711,
+  "lat": 33.8840155,
+  "lon": -5.5704707,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Moulay Meliana صيدلية مولاي مليانة"
+  }
+},
+{
+  "type": "node",
+  "id": 3142381485,
+  "lat": 33.8871508,
+  "lon": -5.5762359,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Annasr شارع النصر",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Annasr صيدلية النصر"
+  }
+},
+{
+  "type": "node",
+  "id": 3142381490,
+  "lat": 33.8819386,
+  "lon": -5.5731861,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Rochd صيدلية بن رشد"
+  }
+},
+{
+  "type": "node",
+  "id": 3144247383,
+  "lat": 33.8895217,
+  "lon": -5.5760072,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Faris صيدلية فارس"
+  }
+},
+{
+  "type": "node",
+  "id": 3213324546,
+  "lat": 33.8966302,
+  "lon": -5.5873400,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:full": "Hay Sidi Said, Lotissement Salam II, Extension 322",
+    "addr:housenumber": "322",
+    "addr:postcode": "50000",
+    "addr:street": "hay essalm 2",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Zahir صيدلية زاهير"
+  }
+},
+{
+  "type": "node",
+  "id": 3214364718,
+  "lat": 33.8991592,
+  "lon": -5.5516749,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "18",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Hassan II شارع الحسن الثاني",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Nouvelle الصيدلية الجديدة"
+  }
+},
+{
+  "type": "node",
+  "id": 3215175236,
+  "lat": 33.8967791,
+  "lon": -5.5831585,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hay Assalam صيدلية حي السلام"
+  }
+},
+{
+  "type": "node",
+  "id": 3216237740,
+  "lat": 33.8948690,
+  "lon": -5.5852147,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Injad صيدلية إنجاد"
+  }
+},
+{
+  "type": "node",
+  "id": 3344232301,
+  "lat": 33.8893735,
+  "lon": -5.5791684,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "27",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Annasr شارع النصر",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Chorfas صيدلية الشرفاء"
+  }
+},
+{
+  "type": "node",
+  "id": 3362202798,
+  "lat": 33.8973294,
+  "lon": -5.5705045,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Cheikh El Kamel صيدلية الشيخ الكامل"
+  }
+},
+{
+  "type": "node",
+  "id": 3366633160,
+  "lat": 33.8915047,
+  "lon": -5.5685459,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bab Rha صيدلية باب الرحى"
+  }
+},
+{
+  "type": "node",
+  "id": 3384663636,
+  "lat": 33.9003709,
+  "lon": -5.5485678,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "7",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Mohammed V شارع محمد الخامس",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Rond Point Caméra صيدلية مدار كاميرا"
+  }
+},
+{
+  "type": "node",
+  "id": 3385807337,
+  "lat": 33.8906799,
+  "lon": -5.5717236,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Meknès شارع مكناس",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bab Khemis صيدلية باب الخميس"
+  }
+},
+{
+  "type": "node",
+  "id": 3404198324,
+  "lat": 33.8796088,
+  "lon": -5.5640693,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "173",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Abdelkrim Al Khattabi شارع عبد الكريم الخطابي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de l'Atlas صيدلية الأطلس"
+  }
+},
+{
+  "type": "node",
+  "id": 3404200404,
+  "lat": 33.8853868,
+  "lon": -5.5650738,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "14",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Abdellah Chefchaouni",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Liberté صيدلية الحرية"
+  }
+},
+{
+  "type": "node",
+  "id": 4043450629,
+  "lat": 33.8822274,
+  "lon": -5.5761549,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Afaq صيدلية الاًفاق"
+  }
+},
+{
+  "type": "node",
+  "id": 4143088481,
+  "lat": 33.8804526,
+  "lon": -5.5772401,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Jamaa Soussi صيدلية جامع السوسي"
+  }
+},
+{
+  "type": "node",
+  "id": 4215971331,
+  "lat": 33.8764963,
+  "lon": -5.5664648,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "10",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Rahal El Meskini",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Sina صيدلية ابن سينا"
+  }
+},
+{
+  "type": "node",
+  "id": 4227058945,
+  "lat": 33.8885918,
+  "lon": -5.5731200,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Meknès صيدلية رياض مكناس"
+  }
+},
+{
+  "type": "node",
+  "id": 4318153052,
+  "lat": 33.8665647,
+  "lon": -5.5524892,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Zitoune صيدلية الزيتون"
+  }
+},
+{
+  "type": "node",
+  "id": 4356630092,
+  "lat": 33.8777404,
+  "lon": -5.5605500,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Dior Jdad صيدلية ديور جداد"
+  }
+},
+{
+  "type": "node",
+  "id": 4773206173,
+  "lat": 33.8544211,
+  "lon": -5.5278611,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Balsam صيدلية بلسم"
+  }
+},
+{
+  "type": "node",
+  "id": 4773211924,
+  "lat": 33.8665319,
+  "lon": -5.5394188,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Zitoune",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de Service صيدلية المصلحة"
+  }
+},
+{
+  "type": "node",
+  "id": 4786725386,
+  "lat": 33.8804300,
+  "lon": -5.5815420,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Abou Ali صيدلية أبو علي"
+  }
+},
+{
+  "type": "node",
+  "id": 4786742560,
+  "lat": 33.8789290,
+  "lon": -5.5743548,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Safae صيدلية صفاء"
+  }
+},
+{
+  "type": "node",
+  "id": 4838947980,
+  "lat": 33.8935053,
+  "lon": -5.5829801,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sidi Said صيدلية سيدي سعيد"
+  }
+},
+{
+  "type": "node",
+  "id": 4857655940,
+  "lat": 33.8740575,
+  "lon": -5.5590030,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de l'Académie صيدلية الأكاديمية"
+  }
+},
+{
+  "type": "node",
+  "id": 4968969821,
+  "lat": 33.8644802,
+  "lon": -5.5421088,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Shimi صيدلية السحيمي"
+  }
+},
+{
+  "type": "node",
+  "id": 4968969822,
+  "lat": 33.8874997,
+  "lon": -5.5415543,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "56",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Bir Anzarene شارع بئر أنزران",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Pasteur صيدلية باستور"
+  }
+},
+{
+  "type": "node",
+  "id": 4968969823,
+  "lat": 33.8897756,
+  "lon": -5.5450361,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Bir Anzarene شارع بئر أنزران",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Clinique صيدلية المصحة"
+  }
+},
+{
+  "type": "node",
+  "id": 4975480922,
+  "lat": 33.8569858,
+  "lon": -5.5408526,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "صيدلية الأسرة"
+  }
+},
+{
+  "type": "node",
+  "id": 4977914041,
+  "lat": 33.9186885,
+  "lon": -5.4837168,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Osra صيدلية الأسرة"
+  }
+},
+{
+  "type": "node",
+  "id": 4978068722,
+  "lat": 33.8579880,
+  "lon": -5.5549754,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Squalli صيدلية الصقلي"
+  }
+},
+{
+  "type": "node",
+  "id": 4978107821,
+  "lat": 33.8699700,
+  "lon": -5.5550911,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "52",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Abdelkrim Al Khattabi شارع عبد الكريم الخطابي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Principale الصيدلية الرئيسية"
+  }
+},
+{
+  "type": "node",
+  "id": 4978107822,
+  "lat": 33.8946655,
+  "lon": -5.5499772,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "5",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Avenue des FAR صيدلية شارع الجيش الملكي",
+    "operator": "Dr.FARES DRISS"
+  }
+},
+{
+  "type": "node",
+  "id": 4978187321,
+  "lat": 33.8687658,
+  "lon": -5.5490291,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50014",
+    "addr:street": "79 BIS HAY CHOUHADAE SIDI BRAHIM",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de l'Université صيدلية الجامعة",
+    "operator": "HAZZAZ BOUCHRA",
+    "phone": "+212 5 35 73 25 59"
+  }
+},
+{
+  "type": "node",
+  "id": 4980360622,
+  "lat": 33.8576870,
+  "lon": -5.5355748,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie La Baraka صيدلية البركة"
+  }
+},
+{
+  "type": "node",
+  "id": 4980874779,
+  "lat": 33.8546631,
+  "lon": -5.5422107,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:full": "27 LOTT MABROUKA HAY BELKHAYAT",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Mabrouka صيدلية مبروكة",
+    "phone": "+212 5 35 70 03 77"
+  }
+},
+{
+  "type": "node",
+  "id": 4980874792,
+  "lat": 33.8592257,
+  "lon": -5.5303016,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sijilmassa صيدلية سجلماسة"
+  }
+},
+{
+  "type": "node",
+  "id": 4980918566,
+  "lat": 33.8605050,
+  "lon": -5.5346736,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Anouar صيدلية الأنوار",
+    "operator": "belcadi azize",
+    "phone": "+212 5 35 64 90 77"
+  }
+},
+{
+  "type": "node",
+  "id": 4980918574,
+  "lat": 33.8568459,
+  "lon": -5.5291029,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Moulay Ali Cherif صيدلية مولاي علي الشريف"
+  }
+},
+{
+  "type": "node",
+  "id": 4988606524,
+  "lat": 33.8676190,
+  "lon": -5.5455112,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50014",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ayachi صيدلية العياشي"
+  }
+},
+{
+  "type": "node",
+  "id": 4988606525,
+  "lat": 33.8665333,
+  "lon": -5.5482972,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "22",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Ahmed ben Driss Mellouli",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Zouine صيدلية الزوين"
+  }
+},
+{
+  "type": "node",
+  "id": 5003246522,
+  "lat": 33.8606512,
+  "lon": -5.5488115,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Zitoune",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Acima صيدلية أسيما"
+  }
+},
+{
+  "type": "node",
+  "id": 5003246532,
+  "lat": 33.8994507,
+  "lon": -5.5467403,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "15",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Mohammed V شارع محمد الخامس",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Centrale الصيدلية المركزية"
+  }
+},
+{
+  "type": "node",
+  "id": 5003249621,
+  "lat": 33.8740880,
+  "lon": -5.5627752,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Touarga صيدلية تواركة"
+  }
+},
+{
+  "type": "node",
+  "id": 5003249623,
+  "lat": 33.8924610,
+  "lon": -5.5591006,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Amal صيدلية الأمل"
+  }
+},
+{
+  "type": "node",
+  "id": 5003261121,
+  "lat": 33.8966929,
+  "lon": -5.5456661,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "60",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Allal Ben Abdellah شارع علال بن عبدالله",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de la Santé صيدلية الصحة",
+    "phone": "+212 5 35 65 67 23"
+  }
+},
+{
+  "type": "node",
+  "id": 5003261124,
+  "lat": 33.8932233,
+  "lon": -5.5387190,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Zenkat Ibn Khaldoun",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Place d'Armes صيدلية ساحة السلاح"
+  }
+},
+{
+  "type": "node",
+  "id": 5003261125,
+  "lat": 33.9022611,
+  "lon": -5.5210486,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Khalid Ibn Oualid",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Badr صيدلية بدر"
+  }
+},
+{
+  "type": "node",
+  "id": 5007285021,
+  "lat": 33.8617708,
+  "lon": -5.5459011,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:city:ar": "مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Kortoba صيدلية قرطبة"
+  }
+},
+{
+  "type": "node",
+  "id": 5008019196,
+  "lat": 33.8625831,
+  "lon": -5.5369066,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Oued Eddahab صيدلية واد الذهب"
+  }
+},
+{
+  "type": "node",
+  "id": 5008019197,
+  "lat": 33.8638968,
+  "lon": -5.5343875,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "46",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Bir Anzarene شارع بئر أنزران",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Moulay Hachem صيدلية مولاي هاشم"
+  }
+},
+{
+  "type": "node",
+  "id": 5016812707,
+  "lat": 33.8697602,
+  "lon": -5.5386175,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "10",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Bir Anzarene شارع بئر أنزران",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Faculté des Lettres صيدلية كلية الآداب"
+  }
+},
+{
+  "type": "node",
+  "id": 5742178422,
+  "lat": 33.8925579,
+  "lon": -5.5288401,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "88",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Saadiyine",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Israe صيدلية إسراء"
+  }
+},
+{
+  "type": "node",
+  "id": 5742178431,
+  "lat": 33.8932828,
+  "lon": -5.5211554,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Saadiyine",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Iraqi صيدلية العراقي"
+  }
+},
+{
+  "type": "node",
+  "id": 6418186796,
+  "lat": 33.8973751,
+  "lon": -5.5656767,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Ville Ancienne صيدلية المدينة القديمة"
+  }
+},
+{
+  "type": "node",
+  "id": 6418186898,
+  "lat": 33.8976684,
+  "lon": -5.5629971,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "52",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Sidi Hammouch",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Haboul صيدلية الهابول"
+  }
+},
+{
+  "type": "node",
+  "id": 6418187786,
+  "lat": 33.9000913,
+  "lon": -5.5555244,
+  "tags": {
+    "addr:city": "Meknès مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Zankat Ferhat Hachehad",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hamria صيدلية الحمرية"
+  }
+},
+{
+  "type": "node",
+  "id": 6602367955,
+  "lat": 33.9010346,
+  "lon": -5.5545764,
+  "tags": {
+    "addr:city": "Meknès مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "زنقة المنصور الذهبي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Belle Vue صيدلية المنظر الجميل"
+  }
+},
+{
+  "type": "node",
+  "id": 6602402779,
+  "lat": 33.9043623,
+  "lon": -5.5617007,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Remmal صيدلية الرمال"
+  }
+},
+{
+  "type": "node",
+  "id": 6938992704,
+  "lat": 33.8975448,
+  "lon": -5.5516694,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "24",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Safi",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Khassa صيدلية الخصة"
+  }
+},
+{
+  "type": "node",
+  "id": 6939017374,
+  "lat": 33.9034292,
+  "lon": -5.5390563,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Sultan Moulay Rachid",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "صيدلية محمد الخامس",
+    "name:en": "Pharmacie Mohamed 5"
+  }
+},
+{
+  "type": "node",
+  "id": 7099789379,
+  "lat": 33.8950345,
+  "lon": -5.5018431,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Amane صيدلية الأمان"
+  }
+},
+{
+  "type": "node",
+  "id": 7099883953,
+  "lat": 33.8932285,
+  "lon": -5.5038071,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Bassatine صيدلية البساتين"
+  }
+},
+{
+  "type": "node",
+  "id": 7099883954,
+  "lat": 33.8967707,
+  "lon": -5.5064893,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Qods صبدلية القدس"
+  }
+},
+{
+  "type": "node",
+  "id": 7099883955,
+  "lat": 33.8969791,
+  "lon": -5.5031373,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Yasmina صيدلية ياسمينة"
+  }
+},
+{
+  "type": "node",
+  "id": 7133638808,
+  "lat": 33.8841046,
+  "lon": -5.4992485,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Azzouhour صيدلية الزهور"
+  }
+},
+{
+  "type": "node",
+  "id": 7133638809,
+  "lat": 33.9012001,
+  "lon": -5.5032079,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Plaisance صيدلية السرور"
+  }
+},
+{
+  "type": "node",
+  "id": 7133638810,
+  "lat": 33.8844602,
+  "lon": -5.5058506,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Achouhadaa صيدلية الشهداء"
+  }
+},
+{
+  "type": "node",
+  "id": 7133638811,
+  "lat": 33.8831181,
+  "lon": -5.5029383,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Dar Achifae صيدلي دار الشفاء"
+  }
+},
+{
+  "type": "node",
+  "id": 7133638812,
+  "lat": 33.8898712,
+  "lon": -5.5039345,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie O.L.M صيدلية الحي العسكري"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643323,
+  "lat": 33.8847920,
+  "lon": -5.4942470,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie 15 Mars صيدلية 15 مارس"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643324,
+  "lat": 33.8895354,
+  "lon": -5.5130278,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hopital Militaire صيدلية المستشفى الجامعي"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643325,
+  "lat": 33.8919295,
+  "lon": -5.5004681,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Boughaleb صيدلية بوغالب"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643326,
+  "lat": 33.8902353,
+  "lon": -5.5161167,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Mouna صيدلية المنى"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643328,
+  "lat": 33.8881912,
+  "lon": -5.4998354,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Oum El Ghait صيدلية أم الغيث"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643329,
+  "lat": 33.8868438,
+  "lon": -5.4974886,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50020",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Youness صيدلية يونس"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643330,
+  "lat": 33.8941410,
+  "lon": -5.5074520,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Nafis صيدلية إبن النفيس"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643331,
+  "lat": 33.8906018,
+  "lon": -5.5251897,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Essaadiyine صيدلية السعدييين"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643332,
+  "lat": 33.8932979,
+  "lon": -5.5173656,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Saadiyine",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Chams صيدلية الشمس"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643333,
+  "lat": 33.8917207,
+  "lon": -5.5061904,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ain Slougui صيدلية عين السلوقي"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643334,
+  "lat": 33.8912250,
+  "lon": -5.5191875,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Mekka صيدلية مكة"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643335,
+  "lat": 33.8955407,
+  "lon": -5.4992075,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie In Yansorkom Allah صيدلية ان ينصركم الله"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643336,
+  "lat": 33.8903317,
+  "lon": -5.4985103,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Ikhlasse صيدلية الإخلاص"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643337,
+  "lat": 33.8804200,
+  "lon": -5.4951141,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Jawharat Al Bassatine صيدلية جوهرة البساتين"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643338,
+  "lat": 33.8923816,
+  "lon": -5.5107958,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "135",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Saadiyine",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bismillah صيدلية بسم الله"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643339,
+  "lat": 33.8892021,
+  "lon": -5.5077668,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hayati صيدلية حياتي"
+  }
+},
+{
+  "type": "node",
+  "id": 7133643340,
+  "lat": 33.8875944,
+  "lon": -5.5030270,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50020",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Anass صيدلية أناس"
+  }
+},
+{
+  "type": "node",
+  "id": 7779167682,
+  "lat": 33.8976017,
+  "lon": -5.5477990,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Rue de Paris",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de l'Hôtel de Ville صيدلية القصر البلدي"
+  }
+},
+{
+  "type": "node",
+  "id": 7857436427,
+  "lat": 33.9022043,
+  "lon": -5.5445518,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie des Urgences صيدلية المستعجلات"
+  }
+},
+{
+  "type": "node",
+  "id": 8364875980,
+  "lat": 33.8993354,
+  "lon": -5.5227433,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Mamounia صيدلية المامونية"
+  }
+},
+{
+  "type": "node",
+  "id": 8364875985,
+  "lat": 33.8984297,
+  "lon": -5.5297934,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "176",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Khaldoun صيدلية بن خلدون"
+  }
+},
+{
+  "type": "node",
+  "id": 8364876001,
+  "lat": 33.8979014,
+  "lon": -5.5355239,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "132",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Masjid صيدلية المسجد"
+  }
+},
+{
+  "type": "node",
+  "id": 8622607117,
+  "lat": 33.9015538,
+  "lon": -5.5968389,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Assakina 5 صيدلية الساكنة"
+  }
+},
+{
+  "type": "node",
+  "id": 8863112339,
+  "lat": 33.9283241,
+  "lon": -5.5045252,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:city:ar": "مكناس",
+    "addr:city:fr": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Addoha 2 Ouislan صيدلية الضحى 2 ويسلان"
+  }
+},
+{
+  "type": "node",
+  "id": 8863126636,
+  "lat": 33.9297257,
+  "lon": -5.5009142,
+  "tags": {
+    "addr:city": "Mèknes",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Dkhissa Ouislane صيدلية الدخيسة ويسلان"
+  }
+},
+{
+  "type": "node",
+  "id": 8863163043,
+  "lat": 33.9219511,
+  "lon": -5.4964640,
+  "tags": {
+    "addr:city": "Mèknes",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Abi Lkassem Zahraoui صيدلية أبو القاسم الزهراوي"
+  }
+},
+{
+  "type": "node",
+  "id": 8863164064,
+  "lat": 33.9226826,
+  "lon": -5.4906012,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ennour صيدلية النور"
+  }
+},
+{
+  "type": "node",
+  "id": 8863167915,
+  "lat": 33.9239891,
+  "lon": -5.4939572,
+  "tags": {
+    "addr:city": "Mèknes",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Abdelkarim El Khattabi صيدلية عبد الكريم الخطابي"
+  }
+},
+{
+  "type": "node",
+  "id": 8863227255,
+  "lat": 33.9204638,
+  "lon": -5.4927069,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Wahda صيدلية الوحدة"
+  }
+},
+{
+  "type": "node",
+  "id": 8863511444,
+  "lat": 33.9207684,
+  "lon": -5.4882957,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Arz de l'Atlas صيدلية أرز الأطلس"
+  }
+},
+{
+  "type": "node",
+  "id": 8863518900,
+  "lat": 33.9187800,
+  "lon": -5.4951946,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Madina صيدلية المدينة"
+  }
+},
+{
+  "type": "node",
+  "id": 8863548101,
+  "lat": 33.9186750,
+  "lon": -5.4903307,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Fés",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Hay صيدلية الحي"
+  }
+},
+{
+  "type": "node",
+  "id": 8863570765,
+  "lat": 33.9150185,
+  "lon": -5.4884659,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "104",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Ceuta",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Rhazzali صيدلية الغزالي"
+  }
+},
+{
+  "type": "node",
+  "id": 8863579904,
+  "lat": 33.9171712,
+  "lon": -5.4930455,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Majd صيدلية المجد"
+  }
+},
+{
+  "type": "node",
+  "id": 8863597962,
+  "lat": 33.9148627,
+  "lon": -5.4910059,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Allal Ibn Abdellah صيدلية علال بن عبد الله"
+  }
+},
+{
+  "type": "node",
+  "id": 8863632070,
+  "lat": 33.9158484,
+  "lon": -5.4833762,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "322",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Al Massira",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Assiha صيدلية رياض الصحة"
+  }
+},
+{
+  "type": "node",
+  "id": 8864128400,
+  "lat": 33.9140816,
+  "lon": -5.4797325,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Wad Al Makhazin صيدلية واد المخازن"
+  }
+},
+{
+  "type": "node",
+  "id": 8864144983,
+  "lat": 33.9133715,
+  "lon": -5.4862529,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "162",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Al Massira",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Espace Santé صيدلية الفضاء الصحي"
+  }
+},
+{
+  "type": "node",
+  "id": 8864182808,
+  "lat": 33.9093907,
+  "lon": -5.4910210,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie La Farge صيدلية لافارج"
+  }
+},
+{
+  "type": "node",
+  "id": 8864259968,
+  "lat": 33.9111574,
+  "lon": -5.4896254,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "47",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue El Massira",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ouislane صيدلية ويسلان"
+  }
+},
+{
+  "type": "node",
+  "id": 8864268332,
+  "lat": 33.9125694,
+  "lon": -5.4834932,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "63",
+    "addr:postcode": "50045",
+    "addr:street": "Rue Nador",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Hikma صيدلية الحكمة"
+  }
+},
+{
+  "type": "node",
+  "id": 8865848018,
+  "lat": 33.9116474,
+  "lon": -5.4805784,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Zerktouni صيدلية الزرقطوني"
+  }
+},
+{
+  "type": "node",
+  "id": 8865859600,
+  "lat": 33.9090346,
+  "lon": -5.4784002,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hay Ennasr صيدلية حي النصر"
+  }
+},
+{
+  "type": "node",
+  "id": 8865888920,
+  "lat": 33.9098985,
+  "lon": -5.4845770,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "197",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Agadir",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Hamd صيدلية الحمد"
+  }
+},
+{
+  "type": "node",
+  "id": 8865896397,
+  "lat": 33.9081557,
+  "lon": -5.4875294,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "191",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Casablanca",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Gibraltar صيدلية جبل طارق"
+  }
+},
+{
+  "type": "node",
+  "id": 8865935617,
+  "lat": 33.9062177,
+  "lon": -5.4827118,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Izdihar صيدلية الإزدهار"
+  }
+},
+{
+  "type": "node",
+  "id": 8865984921,
+  "lat": 33.9024876,
+  "lon": -5.4874732,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Boustane صيدلية البستان"
+  }
+},
+{
+  "type": "node",
+  "id": 8865992969,
+  "lat": 33.9036469,
+  "lon": -5.4844426,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Solfami صيدلية سولفامي"
+  }
+},
+{
+  "type": "node",
+  "id": 8866032723,
+  "lat": 33.9059594,
+  "lon": -5.4784575,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Ouisslane صيدلية رياض ويسلان"
+  }
+},
+{
+  "type": "node",
+  "id": 8866069750,
+  "lat": 33.9012886,
+  "lon": -5.4822966,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Moustawsaf صيدلية المستوصف"
+  }
+},
+{
+  "type": "node",
+  "id": 8866081103,
+  "lat": 33.9033836,
+  "lon": -5.4795336,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ridouane صيدلية الرضوان"
+  }
+},
+{
+  "type": "node",
+  "id": 8866082241,
+  "lat": 33.8984168,
+  "lon": -5.4739634,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Addoha صيدلية الضحى"
+  }
+},
+{
+  "type": "node",
+  "id": 8866122652,
+  "lat": 33.8972157,
+  "lon": -5.4708765,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Arrahma صيدلية الرحمة"
+  }
+},
+{
+  "type": "node",
+  "id": 8866122709,
+  "lat": 33.9064066,
+  "lon": -5.4709871,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ryad Al Omrane صيدلية رياض العمران"
+  }
+},
+{
+  "type": "node",
+  "id": 8866145368,
+  "lat": 33.9035319,
+  "lon": -5.4701466,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Asrar Assiha صيدلية أسرار الصحة"
+  }
+},
+{
+  "type": "node",
+  "id": 8866357808,
+  "lat": 33.9037357,
+  "lon": -5.5168436,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie les Orangers صيدلية الليمون"
+  }
+},
+{
+  "type": "node",
+  "id": 8866399235,
+  "lat": 33.8995176,
+  "lon": -5.5185191,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Route de Fès صيدلية طريق فاس"
+  }
+},
+{
+  "type": "node",
+  "id": 8866413632,
+  "lat": 33.9004571,
+  "lon": -5.5153944,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "5",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Khalid Ibn Oualid",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Massira صيدلية المسيرة"
+  }
+},
+{
+  "type": "node",
+  "id": 8866469468,
+  "lat": 33.9108820,
+  "lon": -5.5264087,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Dawha",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Naourrase صيدلية النورس"
+  }
+},
+{
+  "type": "node",
+  "id": 8866487533,
+  "lat": 33.9123732,
+  "lon": -5.5298407,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Chari3 Sekka صيدلي شارع السكة"
+  }
+},
+{
+  "type": "node",
+  "id": 8866504881,
+  "lat": 33.9099506,
+  "lon": -5.5338636,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Arrahmane صيدلية الرحمان"
+  }
+},
+{
+  "type": "node",
+  "id": 8866538578,
+  "lat": 33.9085845,
+  "lon": -5.5319222,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Ismailia صيدلية الإسماعيلية"
+  }
+},
+{
+  "type": "node",
+  "id": 8868044104,
+  "lat": 33.9076538,
+  "lon": -5.5257847,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sidi Massoud صيدلية سيدي مسعود"
+  }
+},
+{
+  "type": "node",
+  "id": 8868109944,
+  "lat": 33.9073942,
+  "lon": -5.5231895,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Aya صيدلية اًية"
+  }
+},
+{
+  "type": "node",
+  "id": 8868203462,
+  "lat": 33.9059010,
+  "lon": -5.5206236,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Dawha",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie l'Hacienda صيدلية هاسيندا"
+  }
+},
+{
+  "type": "node",
+  "id": 8868226196,
+  "lat": 33.9062711,
+  "lon": -5.5323723,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Ibn Sina زنقة ابن سينا",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Bayrouni صيدلية البيروني"
+  }
+},
+{
+  "type": "node",
+  "id": 8868236815,
+  "lat": 33.9050914,
+  "lon": -5.5295780,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "6",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Allal El Fassi شارع علال الفاسي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Menzeh صيدلية المنزه"
+  }
+},
+{
+  "type": "node",
+  "id": 8868248512,
+  "lat": 33.9024467,
+  "lon": -5.5321327,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "14",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Allal El Fassi شارع علال الفاسي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Belair صيدلية بلير"
+  }
+},
+{
+  "type": "node",
+  "id": 8868901282,
+  "lat": 33.8998387,
+  "lon": -5.5261767,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "175",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Volubilis صيدلية وليلي",
+    "operator": "Dr.BOUZNIQA MANAR"
+  }
+},
+{
+  "type": "node",
+  "id": 8868910420,
+  "lat": 33.8995553,
+  "lon": -5.5326192,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Ibn Sina زنقة ابن سينا",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Grande Gare صيدلية المحطة الكبيرة"
+  }
+},
+{
+  "type": "node",
+  "id": 8869760316,
+  "lat": 33.9054484,
+  "lon": -5.5420253,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Hanane صيدلية الحنان"
+  }
+},
+{
+  "type": "node",
+  "id": 8869783990,
+  "lat": 33.9003938,
+  "lon": -5.5347880,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "شارع الحسن الاول",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hassan Premier صيدلية الحسن الأول"
+  }
+},
+{
+  "type": "node",
+  "id": 8869796040,
+  "lat": 33.9071824,
+  "lon": -5.5384993,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "صيدلية عين الشبيك",
+    "name:en": "Pharmacie Ain Chebbik"
+  }
+},
+{
+  "type": "node",
+  "id": 8869800054,
+  "lat": 33.9014517,
+  "lon": -5.5386436,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "25",
+    "addr:postcode": "50000",
+    "addr:street": "شارع الحسن الاول",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Moulay Ismail صيدلية مولاي اسماعيل"
+  }
+},
+{
+  "type": "node",
+  "id": 8869836656,
+  "lat": 33.9081173,
+  "lon": -5.5427133,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Manar صيدلية المنار"
+  }
+},
+{
+  "type": "node",
+  "id": 8869837720,
+  "lat": 33.9099690,
+  "lon": -5.5402470,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Baja صيدلية ابن باجة"
+  }
+},
+{
+  "type": "node",
+  "id": 8869874087,
+  "lat": 33.9086457,
+  "lon": -5.5512971,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Référence صيدلية المرجع"
+  }
+},
+{
+  "type": "node",
+  "id": 8875404930,
+  "lat": 33.8969419,
+  "lon": -5.5425436,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "59",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Moderne الصيدلية العصرية"
+  }
+},
+{
+  "type": "node",
+  "id": 8878393319,
+  "lat": 33.9003004,
+  "lon": -5.5421911,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "5",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Tlemcen",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie l'Hopital صيدلية المستشفى"
+  }
+},
+{
+  "type": "node",
+  "id": 8878404363,
+  "lat": 33.8992929,
+  "lon": -5.5434810,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "27",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Ouakaât Zellaka",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Salima صيدلية سليمة"
+  }
+},
+{
+  "type": "node",
+  "id": 8878490301,
+  "lat": 33.8995335,
+  "lon": -5.5388513,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Yacoub Al Mansour شارع يعقوب المنصور",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Annahla صيدلية النحلة"
+  }
+},
+{
+  "type": "node",
+  "id": 8880515321,
+  "lat": 33.9044060,
+  "lon": -5.5561406,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie L'Oum صيدلية الأم"
+  }
+},
+{
+  "type": "node",
+  "id": 8880546543,
+  "lat": 33.9075930,
+  "lon": -5.5568519,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "شارع يوغوسلافيا",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Firdaous صيدلية الفردوس"
+  }
+},
+{
+  "type": "node",
+  "id": 8880569516,
+  "lat": 33.9070138,
+  "lon": -5.5588313,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Irfane صيدلية العرفان"
+  }
+},
+{
+  "type": "node",
+  "id": 8880609322,
+  "lat": 33.9116074,
+  "lon": -5.5777386,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sidi Baba صيدلية سيدي بابا"
+  }
+},
+{
+  "type": "node",
+  "id": 8880623676,
+  "lat": 33.9112893,
+  "lon": -5.5808006,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Nassim صيدلية نسيم"
+  }
+},
+{
+  "type": "node",
+  "id": 8880651455,
+  "lat": 33.9086128,
+  "lon": -5.5794529,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie le Conseil صيدلية النصيحة"
+  }
+},
+{
+  "type": "node",
+  "id": 8880688593,
+  "lat": 33.9074423,
+  "lon": -5.5753725,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Abderrahman Ben Zidane صيدلية عبد الرحمن بن زيدان"
+  }
+},
+{
+  "type": "node",
+  "id": 8880718490,
+  "lat": 33.9052369,
+  "lon": -5.5766296,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Rajae صيدلية رجاء"
+  }
+},
+{
+  "type": "node",
+  "id": 8880755655,
+  "lat": 33.9044481,
+  "lon": -5.5808972,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Annamoudajia الصيدلية النموذجية"
+  }
+},
+{
+  "type": "node",
+  "id": 8880783347,
+  "lat": 33.9035328,
+  "lon": -5.5775678,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Oujah Arousse صيدلية وجه عروس"
+  }
+},
+{
+  "type": "node",
+  "id": 8880786486,
+  "lat": 33.9039513,
+  "lon": -5.5738025,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Andalousie صيدلية الأندلس"
+  }
+},
+{
+  "type": "node",
+  "id": 8880833823,
+  "lat": 33.8993417,
+  "lon": -5.5756853,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Inaya صيدلية العناية"
+  }
+},
+{
+  "type": "node",
+  "id": 8880833925,
+  "lat": 33.9016690,
+  "lon": -5.5761241,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Ihssane صيدلية الإحسان"
+  }
+},
+{
+  "type": "node",
+  "id": 8883316076,
+  "lat": 33.9021311,
+  "lon": -5.5819698,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Zenkat 2",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie du Quartier صيدلي الحي"
+  }
+},
+{
+  "type": "node",
+  "id": 8883323647,
+  "lat": 33.8996067,
+  "lon": -5.5790695,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Zerhounia صيدلية الزرهونية"
+  }
+},
+{
+  "type": "node",
+  "id": 8883359769,
+  "lat": 33.8936395,
+  "lon": -5.5877970,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hibat Allah صيدلية هبة الله"
+  }
+},
+{
+  "type": "node",
+  "id": 8883417585,
+  "lat": 33.8966217,
+  "lon": -5.5804900,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Wifak صيدلية الوفاق"
+  }
+},
+{
+  "type": "node",
+  "id": 8883453840,
+  "lat": 33.8932158,
+  "lon": -5.5799516,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Louali صيدلية الوالي"
+  }
+},
+{
+  "type": "node",
+  "id": 8883598886,
+  "lat": 33.8859027,
+  "lon": -5.5976791,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Toulal صيدلية التولال"
+  }
+},
+{
+  "type": "node",
+  "id": 8883683230,
+  "lat": 33.8982090,
+  "lon": -5.5950056,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Assal صيدلية عسال"
+  }
+},
+{
+  "type": "node",
+  "id": 8883701510,
+  "lat": 33.8903573,
+  "lon": -5.5948114,
+  "tags": {
+    "addr:city": "Meknès مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bahajji صيدلية باحجي"
+  }
+},
+{
+  "type": "node",
+  "id": 8883709588,
+  "lat": 33.8960002,
+  "lon": -5.5985156,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Toulal صيدلية رياض تولال"
+  }
+},
+{
+  "type": "node",
+  "id": 8887922513,
+  "lat": 33.8863249,
+  "lon": -5.5925877,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Azzahra صيدلية الزهراء"
+  }
+},
+{
+  "type": "node",
+  "id": 8887967899,
+  "lat": 33.8821131,
+  "lon": -5.5970979,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue 1",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Laghribi صيدلية لغريبي"
+  }
+},
+{
+  "type": "node",
+  "id": 8887991053,
+  "lat": 33.8836453,
+  "lon": -5.5943071,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue 1",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Le Croissant صيدلية الهلال"
+  }
+},
+{
+  "type": "node",
+  "id": 8888013944,
+  "lat": 33.8838971,
+  "lon": -5.6003000,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sevilla صيدلية اشبيلية"
+  }
+},
+{
+  "type": "node",
+  "id": 8890287146,
+  "lat": 33.8840913,
+  "lon": -5.5780946,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Rue 16 زنقة",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Borj Machkouk صيدلية البرج المشقوق"
+  }
+},
+{
+  "type": "node",
+  "id": 8890504400,
+  "lat": 33.8763431,
+  "lon": -5.5771213,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Kamelia صيدلية كاميليا"
+  }
+},
+{
+  "type": "node",
+  "id": 8892621951,
+  "lat": 33.8725184,
+  "lon": -5.5847378,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Hazm صيدلية بن الحزم"
+  }
+},
+{
+  "type": "node",
+  "id": 8892643878,
+  "lat": 33.8728265,
+  "lon": -5.5787371,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie l'Océan صيدلية المحيط"
+  }
+},
+{
+  "type": "node",
+  "id": 8892677448,
+  "lat": 33.8721387,
+  "lon": -5.5757509,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Route Sefita صيدلية طريق سيفيطا"
+  }
+},
+{
+  "type": "node",
+  "id": 8892695571,
+  "lat": 33.8686417,
+  "lon": -5.5765127,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50015",
+    "addr:street": "Avenue Mohammed VI شارع محمد السادس",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie les Parents صيدلية الأبوين"
+  }
+},
+{
+  "type": "node",
+  "id": 8892696725,
+  "lat": 33.8677104,
+  "lon": -5.5812712,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Zitouna صيدلية الزيتونة"
+  }
+},
+{
+  "type": "node",
+  "id": 8892728492,
+  "lat": 33.8687003,
+  "lon": -5.5898639,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Chahdia صيدلية الشهدية"
+  }
+},
+{
+  "type": "node",
+  "id": 8892740502,
+  "lat": 33.8679475,
+  "lon": -5.5848182,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sbaii صيدلية السباعي"
+  }
+},
+{
+  "type": "node",
+  "id": 8892748556,
+  "lat": 33.8652705,
+  "lon": -5.5901606,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Saadi صيدلية السعدي"
+  }
+},
+{
+  "type": "node",
+  "id": 8892752916,
+  "lat": 33.8668500,
+  "lon": -5.5869983,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Mansouri صيدلية المنصوري"
+  }
+},
+{
+  "type": "node",
+  "id": 8892817111,
+  "lat": 33.8648427,
+  "lon": -5.5829477,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Mansour Marjane صيدلية المنصور مرجان"
+  }
+},
+{
+  "type": "node",
+  "id": 8892835644,
+  "lat": 33.8617386,
+  "lon": -5.5852446,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Jawarih صيدلية الجوارح"
+  }
+},
+{
+  "type": "node",
+  "id": 8892936070,
+  "lat": 33.8658592,
+  "lon": -5.5768589,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50015",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Nabil صيدلية نبيل"
+  }
+},
+{
+  "type": "node",
+  "id": 8895195880,
+  "lat": 33.8640593,
+  "lon": -5.5797487,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Attadamoune صيدلية التضامن"
+  }
+},
+{
+  "type": "node",
+  "id": 8895205615,
+  "lat": 33.8619146,
+  "lon": -5.5786473,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Granada صيدلية غرناطة"
+  }
+},
+{
+  "type": "node",
+  "id": 8895221743,
+  "lat": 33.8599582,
+  "lon": -5.5817403,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Tazi صيدلية التازي"
+  }
+},
+{
+  "type": "node",
+  "id": 8895428853,
+  "lat": 33.8528824,
+  "lon": -5.5850207,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Oufquir صيدلية أوفقير"
+  }
+},
+{
+  "type": "node",
+  "id": 8895431023,
+  "lat": 33.8560893,
+  "lon": -5.5881220,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Dalia صيدلية الدالية"
+  }
+},
+{
+  "type": "node",
+  "id": 8895464925,
+  "lat": 33.8508928,
+  "lon": -5.5914140,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Manazil Al Ismailia صيدلية منازل الإسماعيلية"
+  }
+},
+{
+  "type": "node",
+  "id": 8895616096,
+  "lat": 33.8877151,
+  "lon": -5.5701109,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "180",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard El Kods",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ryad صيدلية الرياض"
+  }
+},
+{
+  "type": "node",
+  "id": 8898588374,
+  "lat": 33.9002698,
+  "lon": -5.5675674,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bab Berdaine صيدلية باب البردعين"
+  }
+},
+{
+  "type": "node",
+  "id": 8898606607,
+  "lat": 33.8953820,
+  "lon": -5.5692000,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Nejjarine صيدلية النجارين"
+  }
+},
+{
+  "type": "node",
+  "id": 8898638848,
+  "lat": 33.8950411,
+  "lon": -5.5654722,
+  "tags": {
+    "addr:city": "Meknès مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Kobbat Souk",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Kobbat Essouk صيدلية قبة السوق"
+  }
+},
+{
+  "type": "node",
+  "id": 8898667008,
+  "lat": 33.8931650,
+  "lon": -5.5668529,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "26",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Sekkakine السكاكين",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Fath صيدلية الفتح"
+  }
+},
+{
+  "type": "node",
+  "id": 8898668253,
+  "lat": 33.8937831,
+  "lon": -5.5634700,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie du Progrès صيدلية التقدم"
+  }
+},
+{
+  "type": "node",
+  "id": 8899320596,
+  "lat": 33.8943465,
+  "lon": -5.5605202,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "79",
+    "addr:postcode": "50004",
+    "addr:street": "Avenue Rwamzil",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Rouamzine صيدلية روامزين"
+  }
+},
+{
+  "type": "node",
+  "id": 8899356782,
+  "lat": 33.8905796,
+  "lon": -5.5619735,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Dar Lakbira صيدلي الدار الكبيرة"
+  }
+},
+{
+  "type": "node",
+  "id": 8899419424,
+  "lat": 33.8914108,
+  "lon": -5.5634790,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Darih صيدلية الضريح"
+  }
+},
+{
+  "type": "node",
+  "id": 8899424256,
+  "lat": 33.8884155,
+  "lon": -5.5548771,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Ahram صيدلية الأهرام"
+  }
+},
+{
+  "type": "node",
+  "id": 8901306113,
+  "lat": 33.8848175,
+  "lon": -5.5518128,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie du Mechouar صيدلية المشور"
+  }
+},
+{
+  "type": "node",
+  "id": 8901329293,
+  "lat": 33.8805673,
+  "lon": -5.5445898,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Agdal صيدلية أكدال"
+  }
+},
+{
+  "type": "node",
+  "id": 8901405637,
+  "lat": 33.8781199,
+  "lon": -5.5444711,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Asmae صيدلية أسماء"
+  }
+},
+{
+  "type": "node",
+  "id": 8901441720,
+  "lat": 33.8800133,
+  "lon": -5.5480420,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Lahlimi صيدلية لحليمي"
+  }
+},
+{
+  "type": "node",
+  "id": 8901516506,
+  "lat": 33.8568646,
+  "lon": -5.5323636,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Marmoucha صيدلية مرموشة"
+  }
+},
+{
+  "type": "node",
+  "id": 8901576520,
+  "lat": 33.8563205,
+  "lon": -5.5493557,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Baridiya صيدلية البريدية"
+  }
+},
+{
+  "type": "node",
+  "id": 8901770984,
+  "lat": 33.8662952,
+  "lon": -5.5369727,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "rue Chouaib Doukkali",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Sidi Bouzekri صيدلية سيدي بوزكري"
+  }
+},
+{
+  "type": "node",
+  "id": 8904615436,
+  "lat": 33.8500029,
+  "lon": -5.5623937,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Kenza صيدلية كنزة"
+  }
+},
+{
+  "type": "node",
+  "id": 8904619284,
+  "lat": 33.8456659,
+  "lon": -5.5574062,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Moatamid Ibn Abbad صيدلية المعتمد بن عباد"
+  }
+},
+{
+  "type": "node",
+  "id": 8904686556,
+  "lat": 33.8565627,
+  "lon": -5.5681238,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ryad Al Ismailia صيدلية رياض الإسماعيلية"
+  }
+},
+{
+  "type": "node",
+  "id": 8904700760,
+  "lat": 33.8540950,
+  "lon": -5.5633706,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Prestige صيدلية بريستيج"
+  }
+},
+{
+  "type": "node",
+  "id": 8904715172,
+  "lat": 33.8587934,
+  "lon": -5.5643397,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Zitoune",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Anassi صيدلية آناسي"
+  }
+},
+{
+  "type": "node",
+  "id": 8904719521,
+  "lat": 33.8538109,
+  "lon": -5.5670246,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Nada صيدلية ندى"
+  }
+},
+{
+  "type": "node",
+  "id": 8904768727,
+  "lat": 33.8571202,
+  "lon": -5.5607857,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Atlas Asseha صيدلية أطلس الصحة"
+  }
+},
+{
+  "type": "node",
+  "id": 8904772580,
+  "lat": 33.8521894,
+  "lon": -5.5606289,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibtissamat Ennaim صيدلية إبتسامات النعيم"
+  }
+},
+{
+  "type": "node",
+  "id": 8904785843,
+  "lat": 33.8591021,
+  "lon": -5.5581191,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Zitoune",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie les Nobles صيدلية النبلاء"
+  }
+},
+{
+  "type": "node",
+  "id": 8904824876,
+  "lat": 33.8592920,
+  "lon": -5.5520153,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Zitoune",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Rabha صيدلية رابحة"
+  }
+},
+{
+  "type": "node",
+  "id": 8905686792,
+  "lat": 33.8515803,
+  "lon": -5.5538908,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Tahama صيدلية تهامة"
+  }
+},
+{
+  "type": "node",
+  "id": 8905693805,
+  "lat": 33.8512579,
+  "lon": -5.5573025,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Naim صيدلية نعيم"
+  }
+},
+{
+  "type": "node",
+  "id": 8905701769,
+  "lat": 33.8541301,
+  "lon": -5.5563126,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Narjis صيدلية النرجس"
+  }
+},
+{
+  "type": "node",
+  "id": 8907625036,
+  "lat": 33.8666631,
+  "lon": -5.5605651,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hay Laaouija صيدلية حي العويجة"
+  }
+},
+{
+  "type": "node",
+  "id": 8907642060,
+  "lat": 33.8636985,
+  "lon": -5.5483332,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Chracher صيدلية الشراشر"
+  }
+},
+{
+  "type": "node",
+  "id": 8907716526,
+  "lat": 33.8691663,
+  "lon": -5.5517328,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Meziane صيدلية مزيان"
+  }
+},
+{
+  "type": "node",
+  "id": 8907794070,
+  "lat": 33.8633928,
+  "lon": -5.5516018,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "23",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Zair",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Bab Kbich صيدلية باب كبيش"
+  }
+},
+{
+  "type": "node",
+  "id": 8907826587,
+  "lat": 33.8691684,
+  "lon": -5.5589181,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Palais Al Mansour صيدلية قصر المنصور"
+  }
+},
+{
+  "type": "node",
+  "id": 8907995071,
+  "lat": 33.8671598,
+  "lon": -5.5550965,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Chaouia صيدلية الشاوية"
+  }
+},
+{
+  "type": "node",
+  "id": 8908211255,
+  "lat": 33.8782026,
+  "lon": -5.5700455,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Meknès صيدلية مكناس"
+  }
+},
+{
+  "type": "node",
+  "id": 8908214525,
+  "lat": 33.8741322,
+  "lon": -5.5653916,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Farabi صيدلية الفرابي"
+  }
+},
+{
+  "type": "node",
+  "id": 8908227737,
+  "lat": 33.8777865,
+  "lon": -5.5640694,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Nisrine صيدلية نسرين"
+  }
+},
+{
+  "type": "node",
+  "id": 8909940068,
+  "lat": 33.8720197,
+  "lon": -5.5695681,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Annajat صيدلية النجاة"
+  }
+},
+{
+  "type": "node",
+  "id": 8909958758,
+  "lat": 33.8749911,
+  "lon": -5.5703325,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Al Andalous صيدلية رياض الأندلس"
+  }
+},
+{
+  "type": "node",
+  "id": 8909966953,
+  "lat": 33.8642095,
+  "lon": -5.5752240,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50015",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Florance صيدلية فلورانس"
+  }
+},
+{
+  "type": "node",
+  "id": 8909971776,
+  "lat": 33.8672210,
+  "lon": -5.5708929,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Seif Eddine صيدلية سيف الدين"
+  }
+},
+{
+  "type": "node",
+  "id": 8909972026,
+  "lat": 33.8654771,
+  "lon": -5.5645754,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ibn Tofail صيدلية بن طفيل"
+  }
+},
+{
+  "type": "node",
+  "id": 8909979163,
+  "lat": 33.8686624,
+  "lon": -5.5651379,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ikamate Lamsalla صيدلية إقامة لمصلى"
+  }
+},
+{
+  "type": "node",
+  "id": 8909999122,
+  "lat": 33.8640055,
+  "lon": -5.5617841,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Kettani صيدلية الكتاني"
+  }
+},
+{
+  "type": "node",
+  "id": 8911821896,
+  "lat": 33.8625575,
+  "lon": -5.5661372,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50050",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Riad Zitoune صيدلية رياض الزيتون"
+  }
+},
+{
+  "type": "node",
+  "id": 8911824861,
+  "lat": 33.8593980,
+  "lon": -5.5688041,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50050",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Yassamine صيدلية الياسمين"
+  }
+},
+{
+  "type": "node",
+  "id": 8911827662,
+  "lat": 33.8632178,
+  "lon": -5.5716703,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Lahbib صيدلية الحبيب"
+  }
+},
+{
+  "type": "node",
+  "id": 8911857241,
+  "lat": 33.8612459,
+  "lon": -5.5624559,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Azhar صيدلية الأزهر"
+  }
+},
+{
+  "type": "node",
+  "id": 8914142356,
+  "lat": 33.8557034,
+  "lon": -5.5071928,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Loukmane صيدلية لقمان"
+  }
+},
+{
+  "type": "node",
+  "id": 8914149502,
+  "lat": 33.8536752,
+  "lon": -5.5132003,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Yassine صيدلية ياسين"
+  }
+},
+{
+  "type": "node",
+  "id": 8914176748,
+  "lat": 33.8515851,
+  "lon": -5.5213417,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Inara صيدلية الإنارة",
+    "name:ar": "صيدلية الإنارة",
+    "narrow": "Pharmacie Al Inara"
+  }
+},
+{
+  "type": "node",
+  "id": 8914178061,
+  "lat": 33.8560157,
+  "lon": -5.5162137,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Oussama صيدلية أسامة"
+  }
+},
+{
+  "type": "node",
+  "id": 8914204235,
+  "lat": 33.8712689,
+  "lon": -5.5325639,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Ezzahwa صيدلية الزهوة"
+  }
+},
+{
+  "type": "node",
+  "id": 8914216539,
+  "lat": 33.8735931,
+  "lon": -5.5348954,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Andalous صيدلية الأندلس"
+  }
+},
+{
+  "type": "node",
+  "id": 8914272495,
+  "lat": 33.8949777,
+  "lon": -5.5471547,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Al Wassila صيدلية الوسيلة"
+  }
+},
+{
+  "type": "node",
+  "id": 8914294945,
+  "lat": 33.8948573,
+  "lon": -5.5435941,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Zenkat Abou Ali Ben Rahhal",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Rosée صيدلية الندى"
+  }
+},
+{
+  "type": "node",
+  "id": 8914324976,
+  "lat": 33.8939887,
+  "lon": -5.5409613,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Bendongh زنقة باندونغ",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de Bretagne صيدلية بروطان"
+  }
+},
+{
+  "type": "node",
+  "id": 8914545138,
+  "lat": 33.8971669,
+  "lon": -5.5393468,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Boulevard des F.A.R شارع الجيش الملكي",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie de Paris صيدلية باريس"
+  }
+},
+{
+  "type": "node",
+  "id": 8914630252,
+  "lat": 33.8946997,
+  "lon": -5.5362812,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "45",
+    "addr:postcode": "50000",
+    "addr:street": "Rue Jamal Eddine Alafghani",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Rawnak صيدلية رونق"
+  }
+},
+{
+  "type": "node",
+  "id": 8919965521,
+  "lat": 33.8827640,
+  "lon": -5.5035539,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Layla صيدلية ليلى"
+  }
+},
+{
+  "type": "node",
+  "id": 8920567946,
+  "lat": 33.8992920,
+  "lon": -5.4810167,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:housenumber": "14",
+    "addr:postcode": "50000",
+    "addr:street": "Route de Fès",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Aladdin صيدلية علاء الدين"
+  }
+},
+{
+  "type": "node",
+  "id": 8922989476,
+  "lat": 33.9043338,
+  "lon": -5.5519073,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "شارع الدكتور عبد الكريم الخطيب",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Cornette صيدلية كورنيط"
+  }
+},
+{
+  "type": "node",
+  "id": 8923022809,
+  "lat": 33.8911847,
+  "lon": -5.5767928,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie la Gare Routière صيدلية المحطة الطرقية"
+  }
+},
+{
+  "type": "node",
+  "id": 8926878840,
+  "lat": 33.8933687,
+  "lon": -5.5701055,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Populaire الصيدلية الشعبية"
+  }
+},
+{
+  "type": "node",
+  "id": 8926882161,
+  "lat": 33.8968052,
+  "lon": -5.5316680,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue de la gare",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Itri صيدلية إثري"
+  }
+},
+{
+  "type": "node",
+  "id": 8928811133,
+  "lat": 33.9041537,
+  "lon": -5.5420273,
+  "tags": {
+    "addr:city": "Meknès",
+    "addr:postcode": "50000",
+    "addr:street": "Avenue Zerktouni",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Hôpital Mohamed V صيدلية مستشفى محمد"
+  }
+},
+{
+  "type": "node",
+  "id": 9209726939,
+  "lat": 33.9061302,
+  "lon": -5.5464728,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "pharmacie moulay ismail"
+  }
+},
+{
+  "type": "node",
+  "id": 9792586617,
+  "lat": 33.8592796,
+  "lon": -5.5520290,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "صيدلية رابحة",
+    "name:en": "Rabha Pharmacy",
+    "name:fr": "Pharmacie Rabha",
+    "phone": "+212 5 35 46 77 98"
+  }
+},
+{
+  "type": "node",
+  "id": 9871066563,
+  "lat": 33.8575581,
+  "lon": -5.5832580,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Hakkour"
+  }
+},
+{
+  "type": "node",
+  "id": 9885599694,
+  "lat": 33.8562651,
+  "lon": -5.5452185,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Cité Universitaire صيدلية الحي الجامعي",
+    "name:ar": "صيدلية الحي الجامعي",
+    "name:fr": "Pharmacie Cité Universitaire"
+  }
+},
+{
+  "type": "node",
+  "id": 9885633735,
+  "lat": 33.8540675,
+  "lon": -5.5473420,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Layane صيدلية ليان",
+    "name:ar": "صيدلية ليان",
+    "name:fr": "Pharmacie Layane"
+  }
+},
+{
+  "type": "node",
+  "id": 9886087822,
+  "lat": 33.8515527,
+  "lon": -5.5694315,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Aswar Meknès صيدلية أسوار مكناس",
+    "name:ar": "صيدلية أسوار مكناس",
+    "name:fr": "Pharmacie Aswar Meknès"
+  }
+},
+{
+  "type": "node",
+  "id": 11236682120,
+  "lat": 33.8456039,
+  "lon": -5.5510678,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "les Jardins des oliviers"
+  }
+},
+{
+  "type": "node",
+  "id": 11500890257,
+  "lat": 33.8953629,
+  "lon": -5.5280628,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacy Zenith"
+  }
+},
+{
+  "type": "node",
+  "id": 11500919678,
+  "lat": 33.8930206,
+  "lon": -5.5336380,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacy Pierre Curie"
+  }
+},
+{
+  "type": "node",
+  "id": 11763736883,
+  "lat": 33.8549241,
+  "lon": -5.5915698,
+  "tags": {
+    "addr:city": "Meknès ⴰⵎⴽⵏⴰⵙ مكناس",
+    "addr:housenumber": "155",
+    "addr:postcode": "50000",
+    "addr:street": "DIAR AL MADINA",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie BELMADANI صيدلية بلمدني"
+  }
+},
+{
+  "type": "node",
+  "id": 11968762969,
+  "lat": 33.8523546,
+  "lon": -5.5788403,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "صيدلية رياض أناسي",
+    "name:fr": "Pharmacie Riad Anassi"
+  }
+},
+{
+  "type": "node",
+  "id": 11970116169,
+  "lat": 33.8493337,
+  "lon": -5.5745731,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "صيدلية السرور",
+    "name:fr": "Pharmacie Le Bonheur"
+  }
+},
+{
+  "type": "node",
+  "id": 12176542524,
+  "lat": 33.9003487,
+  "lon": -5.5340729,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Para Masjid Iran"
+  }
+},
+{
+  "type": "node",
+  "id": 12811425530,
+  "lat": 33.8779373,
+  "lon": -5.5787439,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie El Fadilia صيدلية الفاضلية"
+  }
+},
+{
+  "type": "node",
+  "id": 13323683232,
+  "lat": 33.8835258,
+  "lon": -5.5485821,
+  "tags": {
+    "addr:housenumber": "25",
+    "addr:street": "Avenue Lalla Khadra",
+    "amenity": "pharmacy",
+    "name": "Pharmacie Kassbah صيدلية القصبة"
+  }
+},
+{
+  "type": "node",
+  "id": 13325730035,
+  "lat": 33.8589134,
+  "lon": -5.5431371,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "صيدلية ميموزا"
+  }
+},
+{
+  "type": "node",
+  "id": 13687339878,
+  "lat": 33.8543430,
+  "lon": -5.5817932,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Tilleul Marjane"
+  }
+},
+{
+  "type": "node",
+  "id": 13732274726,
+  "lat": 33.9147942,
+  "lon": -5.4785162,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Pharmacie Roche Rouge"
+  }
+},
+{
+  "type": "node",
+  "id": 13786706102,
+  "lat": 33.8689200,
+  "lon": -5.5292510,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Pharmacie loubaba"
+  }
+},
+{
+  "type": "node",
+  "id": 13786706104,
+  "lat": 33.8555170,
+  "lon": -5.5379040,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "صيدلية الإرشاد"
+  }
+},
+{
+  "type": "way",
+  "id": 1496318255,
+  "center": {
+    "lat": 33.8933852,
+    "lon": -5.5700896
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "name": "Pharmacie Populaire الصيدلية الشعبية"
+  }
+}
+
+  ]
+}

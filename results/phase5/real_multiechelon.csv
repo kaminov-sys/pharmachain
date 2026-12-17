@@ -1,0 +1,4 @@
+import_lead_time,days,GSM,decoupled,leaves_only,leaves_only_penalty_pct
+median,101.0,519.6,521.0,1351.5,160.1
+p75,149.0,581.3,582.6,1631.5,180.7
+p90,217.0,653.4,654.8,1960.8,200.1

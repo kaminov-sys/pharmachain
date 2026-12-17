@@ -1,0 +1,68 @@
+Clinique Khlalfa                                        |              | 34.6695 -4.6213 |  
+-                                                       |              | 33.6858 -5.3765 |  
+Centre hospitalier universitaire Hassan II              |              | 34.0037 -4.9638 |  
+Cabinet de Rheumatologie                                | rue mohamed  | 34.037 -5.0019 |  
+Riyadh Al Qastani Hospital                              |              | 33.8974 -5.5641 |  
+Gynécologue Obstétricien                                |              | 33.8589 -5.5717 |  
+Centre de Santé Urbain Niveau 1 Al Wahda                |              | 33.8539 -5.5449 |  
+مستشفى                                                  |              | 34.6322 -4.9141 |  
+مستشفى بانيو                                            |              | 33.9033 -5.5146 |  
+مستشفى بن صميم                                          |              | 33.498 -5.1682 |  
+المركز الصحي ويسلان 2                                   |              | 33.9084 -5.4904 |  fertility
+Hospital moulay Ismail                                  |              | 33.8938 -5.5463 |  
+Hôpital Provincial 20 Août                              |              | 33.4392 -5.2144 |  
+مركز طب الادمان Centre d'Addictologie, Meknès           |              | 33.8944 -5.5766 |  
+Clinical Inéa Taounate مستشفى متخصص                     |              | 34.5194 -4.646 |  
+Akdital Fès - Hôpital International de Fès              |              | 33.9924 -4.9876 |  
+المركز الصحي القروي البسابسة                            |              | 34.283 -4.706 |  
+مستشفى الوردزاغ                                         |              | 34.5344 -4.9684 |  
+Centre Echifa De Kinésithérapie & Physiothérapie        |              | 34.5488 -4.6419 |  
+Centre santé jnanate                                    |              | 34.0715 -4.9623 |  
+Clinique Taiba                                          |              | 34.0174 -4.996 |  
+Centre de Radiologie Benchekroun - CRDIB                | Fès          | 34.0272 -4.9943 |  radiology;diagnostic
+Dar Al Chifae Fès                                       |              | 34.0336 -5.0203 |  
+University hospital Hassan II                           |              | 34.0043 -4.9623 |  
+-                                                       |              | 34.6695 -4.6213 |  
+Clinique de Taounate                                    |              | 34.5178 -4.6463 |  
+Hopital de Taounate                                     |              | 34.522 -4.6409 |  
+Hopital Ibn Baja                                        |              | 34.2157 -4.0046 |  
+Dispensaire                                             |              | 33.6896 -5.3724 |  
+Hôpital                                                 |              | 33.6859 -5.3766 |  
+Hôpital Hay Salam                                       |              | 33.8955 -5.5838 |  
+Hôpital Siid Baba                                       | Meknès مكناس | 33.912 -5.5774 |  
+La croix rouge                                          |              | 33.902 -5.5772 |  
+-                                                       |              | 33.903 -5.5784 |  
+Hôpital                                                 |              | 33.6791 -5.3768 |  
+Centre de Santé Essalam                                 |              | 33.5199 -5.1195 |  
+Clinique RAIS                                           | Fès          | 34.0335 -5.0062 |  
+Polyclinique Ahadaf                                     |              | 33.4427 -5.2227 |  
+-                                                       |              | 33.5361 -5.1168 |  
+Croissant rouge marocain                                | rue mohamed  | 34.0382 -5.0006 |  
+Hôpital Omar Drissi                                     |              | 34.0574 -4.9814 |  
+L'Hôpital Mohamed V                                     |              | 33.8269 -4.836 |  
+مستشفى ابن البتطار                                      | فاس          | 34.0426 -4.9848 |  
+مصحة الكوثر                                             | fez          | 34.0144 -4.9998 |  
+-                                                       |              | 33.8974 -5.5641 |  
+Centre de radiologie Benchekroun CRDIB                  | Fès          | 34.0272 -4.9944 |  radiology;diagnostic
+Hopital Ibn Alkhatib                                    | Fès          | 34.0636 -4.9902 |  
+Hôpital de Kaf El Ghar                                  |              | 34.5083 -4.2601 |  
+مستشفى الغساني                                          | فاس          | 34.0447 -4.985 |  
+Hôpital Militaire Moulay Ismail                         |              | 33.8888 -5.5232 |  
+-                                                       |              | 33.7498 -5.4871 |  
+Hôpital Ahdav                                           |              | 33.4428 -5.2286 |  
+Centre de santé adarissa                                |              | 34.0174 -5.0136 |  
+hôpital Sidi Said                                       |              | 33.8933 -5.5779 |  
+-                                                       |              | 33.3864 -4.8342 |  
+Centre de santé - Takadoum                              |              | 33.8842 -5.5768 |  
+-                                                       |              | 33.0471 -3.9952 | public 
+dispenssaire ain zliten                                 | Fes Médina a | 34.0641 -4.981 |  
+croissant rouge el batha                                | Fes Médina b | 34.0598 -4.9821 |  
+docteur Générale                                        | Fes Médina b | 34.0603 -4.9816 |  
+Clinic El Menzah                                        | Meknès       | 33.9003 -5.5543 |  
+-                                                       |              | 34.053 -4.9882 |  
+Hopital Ibn Khaldoun                                    |              | 34.0633 -4.9908 |  
+-                                                       |              | 34.0451 -4.9853 |  
+مستشفى إيموزار مرموشة - Imouzzer Marmoucha Hospital     | Imouzzer Mar | 33.4683 -4.3011 |  
+Mohemed V                                               |              | 33.9039 -5.5404 |  
+Hospital moulay Ismail                                  |              | 33.8924 -5.545 |  
+host                                                    |              | 34.3171 -4.7964 |  

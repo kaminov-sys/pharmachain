@@ -1,0 +1,938 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "timestamp_areas_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1786951782,
+  "lat": 34.6695404,
+  "lon": -4.6212783,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clinique Khlalfa"
+  }
+},
+{
+  "type": "node",
+  "id": 3129815135,
+  "lat": 33.6858320,
+  "lon": -5.3765434,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3899915428,
+  "lat": 34.0036766,
+  "lon": -4.9637961,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre hospitalier universitaire Hassan II",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5558891231,
+  "lat": 34.0369853,
+  "lon": -5.0019344,
+  "tags": {
+    "addr:city": "rue mohamed ZARKTOUNI FEZ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Cabinet de Rheumatologie",
+    "operator": "DR LAZRAK",
+    "phone": "+212 5 35 62 50 99"
+  }
+},
+{
+  "type": "node",
+  "id": 5892663404,
+  "lat": 33.8974417,
+  "lon": -5.5640886,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Riyadh Al Qastani Hospital مستشفى رياض القسطاني",
+    "name:ar": "مستشفى رياض القسطاني",
+    "name:fr": "Riyadh Al Qastani Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9792586717,
+  "lat": 33.8589416,
+  "lon": -5.5717484,
+  "tags": {
+    "addr:housenumber": "E13",
+    "addr:postcode": "50050",
+    "addr:street": "Riad Azzaytoune B",
+    "amenity": "hospital",
+    "email": "nabil@gynecomeknes.ma",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "name": "طبيب النساء و التوليد",
+    "name:en": "Gynecologist",
+    "name:fr": "Gynécologue Obstétricien",
+    "opening_hours": "24/7",
+    "phone": "+212 5 35 46 82 82",
+    "website": "https://gynecomeknes.ma/"
+  }
+},
+{
+  "type": "node",
+  "id": 9885635629,
+  "lat": 33.8539401,
+  "lon": -5.5449476,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "المركز الصحي الحضري المستوى 1 الوحدة",
+    "name:ar": "المركز الصحي الحضري المستوى 1 الوحدة",
+    "name:ber": "ⴰⵎⵎⴰⵙ ⴰⴷⵓⵙⴰⵏ ⴰⵖⵔⵎⴰⵏ ⴰⵍ ⵡⴰⵃⴷⴰ",
+    "name:fr": "Centre de Santé Urbain Niveau 1 Al Wahda"
+  }
+},
+{
+  "type": "node",
+  "id": 10293916500,
+  "lat": 34.6321673,
+  "lon": -4.9140958,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى"
+  }
+},
+{
+  "type": "node",
+  "id": 11223466688,
+  "lat": 33.9032974,
+  "lon": -5.5146489,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى بانيو"
+  }
+},
+{
+  "type": "node",
+  "id": 11242294480,
+  "lat": 33.4980278,
+  "lon": -5.1681919,
+  "tags": {
+    "abandoned": "yes",
+    "amenity": "hospital",
+    "description": "الدمار و الخراب يسود المكان",
+    "healthcare": "hospital",
+    "name": "مستشفى بن صميم",
+    "ruins:building": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11245299924,
+  "lat": 33.9084211,
+  "lon": -5.4903978,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "fertility",
+    "name": "المركز الصحي ويسلان 2"
+  }
+},
+{
+  "type": "node",
+  "id": 11510958381,
+  "lat": 33.8937740,
+  "lon": -5.5463359,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital moulay Ismail"
+  }
+},
+{
+  "type": "node",
+  "id": 12118900630,
+  "lat": 33.4392031,
+  "lon": -5.2144338,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Provincial 20 Août"
+  }
+},
+{
+  "type": "node",
+  "id": 13239670915,
+  "lat": 33.8943596,
+  "lon": -5.5766481,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز طب الادمان Centre d'Addictologie, Meknès"
+  }
+},
+{
+  "type": "node",
+  "id": 13743864901,
+  "lat": 34.5194273,
+  "lon": -4.6459826,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Clinical Inéa Taounate مستشفى متخصص"
+  }
+},
+{
+  "type": "node",
+  "id": 13745955205,
+  "lat": 33.9924450,
+  "lon": -4.9875794,
+  "tags": {
+    "amenity": "hospital",
+    "name": "أكديطال المصحة الدولية فاس",
+    "name:fr": "Akdital Fès - Hôpital International de Fès"
+  }
+},
+{
+  "type": "node",
+  "id": 13749564603,
+  "lat": 34.2829919,
+  "lon": -4.7060296,
+  "tags": {
+    "amenity": "hospital",
+    "name": "المركز الصحي القروي البسابسة"
+  }
+},
+{
+  "type": "node",
+  "id": 13755934403,
+  "lat": 34.5344065,
+  "lon": -4.9683983,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الوردزاغ"
+  }
+},
+{
+  "type": "node",
+  "id": 13765775301,
+  "lat": 34.5487720,
+  "lon": -4.6419010,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre Echifa De Kinésithérapie & Physiothérapie",
+    "opening_hours": "Mo-Sa 09:00-01:00",
+    "phone": "+212 6 90 68 18 81"
+  }
+},
+{
+  "type": "node",
+  "id": 13782825404,
+  "lat": 34.0715350,
+  "lon": -4.9623360,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Centre santé jnanate"
+  }
+},
+{
+  "type": "node",
+  "id": 13782825910,
+  "lat": 34.0173700,
+  "lon": -4.9959900,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Clinique Taiba"
+  }
+},
+{
+  "type": "node",
+  "id": 13794208681,
+  "lat": 34.0271946,
+  "lon": -4.9943471,
+  "tags": {
+    "addr:city": "Fès",
+    "addr:housename": "RDC Fès Health Plaza",
+    "addr:postcode": "30000",
+    "addr:street": "Rue Al Hoceima زنقة الحسيمة",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "radiology;diagnostic_radiology",
+    "name": "Centre de Radiologie Benchekroun - CRDIB"
+  }
+},
+{
+  "type": "node",
+  "id": 13830525202,
+  "lat": 34.0335810,
+  "lon": -5.0203460,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dar Al Chifae Fès"
+  }
+},
+{
+  "type": "way",
+  "id": 150786744,
+  "center": {
+    "lat": 34.0043481,
+    "lon": -4.9622857
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "University hospital Hassan II",
+    "note": "Fix french and arabic name"
+  }
+},
+{
+  "type": "way",
+  "id": 167287850,
+  "center": {
+    "lat": 34.6695391,
+    "lon": -4.6212776
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 167449397,
+  "center": {
+    "lat": 34.5177814,
+    "lon": -4.6462989
+  },
+  "tags": {
+    "amenity": "hospital",
+    "designation": "Clinique de Taounate",
+    "healthcare": "hospital",
+    "name": "Clinique de Taounate"
+  }
+},
+{
+  "type": "way",
+  "id": 167453193,
+  "center": {
+    "lat": 34.5219661,
+    "lon": -4.6408908
+  },
+  "tags": {
+    "amenity": "hospital",
+    "designation": "Hopital de Taounate",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hopital de Taounate"
+  }
+},
+{
+  "type": "way",
+  "id": 249825643,
+  "center": {
+    "lat": 34.2156594,
+    "lon": -4.0046026
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hopital Ibn Baja"
+  }
+},
+{
+  "type": "way",
+  "id": 307567787,
+  "center": {
+    "lat": 33.6896185,
+    "lon": -5.3723615
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dispensaire"
+  }
+},
+{
+  "type": "way",
+  "id": 307775418,
+  "center": {
+    "lat": 33.6858803,
+    "lon": -5.3765791
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital"
+  }
+},
+{
+  "type": "way",
+  "id": 315392072,
+  "center": {
+    "lat": 33.8954897,
+    "lon": -5.5838218
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Hay Salam مستشفى حي السلام",
+    "name:ar": "مستشفى حي السلام",
+    "name:fr": "Hôpital Hay Salam"
+  }
+},
+{
+  "type": "way",
+  "id": 315799098,
+  "center": {
+    "lat": 33.9120470,
+    "lon": -5.5774214
+  },
+  "tags": {
+    "addr:city": "Meknès مكناس",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Siid Baba مستشفى سيد بابا",
+    "name:ar": "مستشفى سيد بابا",
+    "name:fr": "Hôpital Siid Baba"
+  }
+},
+{
+  "type": "way",
+  "id": 315802633,
+  "center": {
+    "lat": 33.9019740,
+    "lon": -5.5772462
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "La croix rouge"
+  }
+},
+{
+  "type": "way",
+  "id": 315802635,
+  "center": {
+    "lat": 33.9029611,
+    "lon": -5.5783818
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 316939586,
+  "center": {
+    "lat": 33.6790670,
+    "lon": -5.3768089
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hôpital"
+  }
+},
+{
+  "type": "way",
+  "id": 325764366,
+  "center": {
+    "lat": 33.5199205,
+    "lon": -5.1194827
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Centre de Santé Essalam"
+  }
+},
+{
+  "type": "way",
+  "id": 394139696,
+  "center": {
+    "lat": 34.0335173,
+    "lon": -5.0062110
+  },
+  "tags": {
+    "addr:city": "Fès",
+    "addr:city:ar": "فاس",
+    "addr:city:es": "Fez",
+    "addr:city:fr": "Fès",
+    "addr:district": "Fès",
+    "addr:district:ar": "فاس",
+    "addr:district:es": "Fez",
+    "addr:district:fr": "Fès",
+    "addr:housenumber": "16",
+    "addr:street": "Avenue Allal Ben Abdallah",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clinique RAIS",
+    "phone": "+212 5 35 62 11 08"
+  }
+},
+{
+  "type": "way",
+  "id": 478314146,
+  "center": {
+    "lat": 33.4427162,
+    "lon": -5.2227346
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Polyclinique Ahadaf"
+  }
+},
+{
+  "type": "way",
+  "id": 482573247,
+  "center": {
+    "lat": 33.5361164,
+    "lon": -5.1167979
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 530892959,
+  "center": {
+    "lat": 34.0382154,
+    "lon": -5.0006078
+  },
+  "tags": {
+    "addr:city": "rue mohamed el hansali fes",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Croissant rouge marocain",
+    "phone": "+212 5 35 62 40 42"
+  }
+},
+{
+  "type": "way",
+  "id": 533829327,
+  "center": {
+    "lat": 34.0573836,
+    "lon": -4.9814196
+  },
+  "tags": {
+    "addr:street": "Av Allal El Fassi Avenue de La Liberte, Fès, Maroc",
+    "alt_name": "Hopital Bab Lahdid",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Omar Drissi",
+    "name:en": "Omar Drissi Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 538380905,
+  "center": {
+    "lat": 33.8269203,
+    "lon": -4.8360052
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "L'Hôpital Mohamed V"
+  }
+},
+{
+  "type": "way",
+  "id": 561184067,
+  "center": {
+    "lat": 34.0425666,
+    "lon": -4.9847657
+  },
+  "tags": {
+    "addr:city": "فاس",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى ابن البتطار",
+    "name:ar": "مستشفى ابن البتطار"
+  }
+},
+{
+  "type": "way",
+  "id": 607107945,
+  "center": {
+    "lat": 34.0143665,
+    "lon": -4.9998494
+  },
+  "tags": {
+    "addr:city": "fez",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "مصحة الكوثر",
+    "name:ar": "الكوثر"
+  }
+},
+{
+  "type": "way",
+  "id": 624053477,
+  "center": {
+    "lat": 33.8974404,
+    "lon": -5.5641002
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 697907176,
+  "center": {
+    "lat": 34.0271860,
+    "lon": -4.9944183
+  },
+  "tags": {
+    "addr:city": "Fès",
+    "addr:housename": "RDC Fès Health Plaza",
+    "addr:postcode": "30000",
+    "addr:street": "Rue Al Hoceima زنقة الحسيمة",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "radiology;diagnostic_radiology",
+    "name": "Centre de radiologie Benchekroun CRDIB"
+  }
+},
+{
+  "type": "way",
+  "id": 789181172,
+  "center": {
+    "lat": 34.0636488,
+    "lon": -4.9901604
+  },
+  "tags": {
+    "addr:city": "Fès",
+    "addr:city:ar": "فاس",
+    "addr:city:es": "Fez",
+    "addr:city:fr": "Fès",
+    "addr:district": "Fès",
+    "addr:district:ar": "فاس",
+    "addr:district:es": "Fez",
+    "addr:district:fr": "Fès",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hopital Ibn Alkhatib"
+  }
+},
+{
+  "type": "way",
+  "id": 789182445,
+  "center": {
+    "lat": 34.5083250,
+    "lon": -4.2601019
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital de Kaf El Ghar",
+    "name:fr": "Hôpital de Kaf El Ghar"
+  }
+},
+{
+  "type": "way",
+  "id": 789182504,
+  "center": {
+    "lat": 34.0446665,
+    "lon": -4.9850250
+  },
+  "tags": {
+    "addr:city": "فاس",
+    "addr:street": "طريق مستشفى الغساني",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الغساني",
+    "name:ar": "مستشفى الغساني",
+    "name:en": "Ghassani Hospital",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 789245096,
+  "center": {
+    "lat": 33.8888423,
+    "lon": -5.5232409
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Militaire Moulay Ismail"
+  }
+},
+{
+  "type": "way",
+  "id": 789271571,
+  "center": {
+    "lat": 33.7497908,
+    "lon": -5.4871253
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 789282981,
+  "center": {
+    "lat": 33.4427961,
+    "lon": -5.2286411
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Ahdav مستوصف أحداف",
+    "name:ar": "مستوصف أحداف",
+    "name:fr": "Hôpital Ahdav"
+  }
+},
+{
+  "type": "way",
+  "id": 789284217,
+  "center": {
+    "lat": 34.0173921,
+    "lon": -5.0136059
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre de santé adarissa المركز الصحي الادارسة",
+    "name:ar": "المركز الصحي الادارسة",
+    "name:fr": "Centre de santé adarissa"
+  }
+},
+{
+  "type": "way",
+  "id": 789285038,
+  "center": {
+    "lat": 33.8932766,
+    "lon": -5.5779189
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "layer": "-1",
+    "name": "hôpital Sidi Said مستشفى سيدي سعيد",
+    "name:ar": "مستشفى سيدي سعيد",
+    "name:fr": "hôpital Sidi Said"
+  }
+},
+{
+  "type": "way",
+  "id": 789296249,
+  "center": {
+    "lat": 33.3863973,
+    "lon": -4.8341629
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 789296760,
+  "center": {
+    "lat": 33.8841595,
+    "lon": -5.5767698
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre de santé - Takadoum"
+  }
+},
+{
+  "type": "way",
+  "id": 789785350,
+  "center": {
+    "lat": 33.0471284,
+    "lon": -3.9952046
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 789787636,
+  "center": {
+    "lat": 34.0641064,
+    "lon": -4.9809569
+  },
+  "tags": {
+    "addr:city": "Fes Médina ain zleten",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "dispenssaire ain zliten"
+  }
+},
+{
+  "type": "way",
+  "id": 789787792,
+  "center": {
+    "lat": 34.0597948,
+    "lon": -4.9821199
+  },
+  "tags": {
+    "addr:city": "Fes Médina batha",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "croissant rouge el batha الهلال الاحمر",
+    "name:ar": "الهلال الاحمر",
+    "name:fr": "croissant rouge el batha"
+  }
+},
+{
+  "type": "way",
+  "id": 789788356,
+  "center": {
+    "lat": 34.0602977,
+    "lon": -4.9816195
+  },
+  "tags": {
+    "addr:city": "Fes Médina batha",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "docteur Générale",
+    "operator": "Mohamed Bennis"
+  }
+},
+{
+  "type": "way",
+  "id": 789802896,
+  "center": {
+    "lat": 33.9003174,
+    "lon": -5.5543410
+  },
+  "tags": {
+    "addr:city": "Meknès",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Clinic El Menzah",
+    "name:en": "Clinic El Menzah"
+  }
+},
+{
+  "type": "way",
+  "id": 863358238,
+  "center": {
+    "lat": 34.0529931,
+    "lon": -4.9882426
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 919406293,
+  "center": {
+    "lat": 34.0632898,
+    "lon": -4.9907796
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hopital Ibn Khaldoun"
+  }
+},
+{
+  "type": "way",
+  "id": 919586648,
+  "center": {
+    "lat": 34.0451081,
+    "lon": -4.9852771
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1225773327,
+  "center": {
+    "lat": 33.4683163,
+    "lon": -4.3010944
+  },
+  "tags": {
+    "addr:city": "Imouzzer Marmoucha إموزار مرموشة",
+    "addr:postcode": "33152",
+    "amenity": "hospital",
+    "building:levels": "2",
+    "healthcare": "hospital",
+    "name": "مستشفى إيموزار مرموشة - Imouzzer Marmoucha Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1239114440,
+  "center": {
+    "lat": 33.9038637,
+    "lon": -5.5403708
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mohemed V"
+  }
+},
+{
+  "type": "way",
+  "id": 1239116235,
+  "center": {
+    "lat": 33.8924307,
+    "lon": -5.5450299
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital moulay Ismail"
+  }
+},
+{
+  "type": "way",
+  "id": 1264759985,
+  "center": {
+    "lat": 34.3170775,
+    "lon": -4.7963988
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "host"
+  }
+}
+
+  ]
+}

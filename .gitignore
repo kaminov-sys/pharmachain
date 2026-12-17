@@ -8,3 +8,6 @@ __pycache__/
 broadcast/*/*/run-[0-9]*.json
 broadcast/*/*/run-latest.[0-9]*.json
 broadcast/*/*/*.lock
+
+# UNICEF publication: cited in data/real/README.md, not redistributed
+data/real/unicef/*.pdf
