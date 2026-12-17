@@ -1,0 +1,10 @@
+Third-party data (not covered by the MIT licence above)
+
+The files under data/real/ and the derived fixture test/fixtures/real_replay.json
+come from third parties and keep their own licences, listed in data/real/README.md:
+- Kaggle "Pharma sales data" (M. Zdravkovic): CC BY-NC 4.0 (attribution, non-commercial use only);
+- OpenStreetMap data and OSRM matrices derived from it: ODbL 1.0, (c) OpenStreetMap contributors;
+- CNOPS "Referentiel des medicaments" (data.gov.ma): ODbL;
+- USAID SCMS shipment data: U.S. Government open data (public domain);
+- openFDA drug enforcement reports: public domain (CC0).
+Dependencies under lib/ (forge-std, OpenZeppelin Contracts) keep their own licences.

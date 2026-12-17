@@ -88,7 +88,7 @@ Production: the `AccessManager` admin and REGULATOR should be multisigs (e.g. Sa
 
 ## Licence
 
-Code: [MIT](LICENSE). Third-party data under `data/real/` (and the derived replay fixture) keep their own
+Code: [MIT](LICENSE). Third-party data ([NOTICE](NOTICE)) under `data/real/` (and the derived replay fixture) keep their own
 licences, listed in [`data/real/README.md`](data/real/README.md): the pharmacy sales data are CC BY-NC 4.0
 (non-commercial use, with attribution), OpenStreetMap-derived data are ODbL (© OpenStreetMap contributors).
 
