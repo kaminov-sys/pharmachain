@@ -85,3 +85,14 @@ The deployer becomes admin and regulator and funds the nine demo actors (0.015 E
 covers deployment, seeding and funding. `script/Deploy.s.sol` deploys the bare contracts without demo data.
 
 Production: the `AccessManager` admin and REGULATOR should be multisigs (e.g. Safe), not the deployer key.
+
+## Licence
+
+Code: [MIT](LICENSE). Third-party data under `data/real/` (and the derived replay fixture) keep their own
+licences, listed in [`data/real/README.md`](data/real/README.md): the pharmacy sales data are CC BY-NC 4.0
+(non-commercial use, with attribution), OpenStreetMap-derived data are ODbL (© OpenStreetMap contributors).
+
+## Citation
+
+A paper describing this work, "Compliance-Gated Tokenization and Verifiable Inventory Decisions for
+Pharmaceutical Supply Chains on Ethereum", is in preparation; the citation will be added here when it is published.
