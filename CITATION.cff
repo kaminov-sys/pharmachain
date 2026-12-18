@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "PharmaChain: compliance-gated tokenization and verifiable inventory decisions for pharmaceutical supply chains on Ethereum"
+abstract: >-
+  Ethereum contracts in which pharmaceutical batches are ERC-1155 tokens whose every transfer passes a
+  compliance engine (licences, storage capabilities, quality release, recall, storage breach, dynamic expiry),
+  serialized boxes are verified through a Merkle commitment and a decommission bitmap, storage conditions are
+  recorded without a sensor network, and custody is bound to an EIP-712 carrier signature; plus an
+  operations-research optimization layer (inventory policies, lot sizing, routing, inventory routing,
+  facility location, multi-echelon safety stock, stochastic prepositioning) evaluated on real public data.
+type: software
+authors:
+  - given-names: Ayman
+    family-names: El Kaab
+    email: elkaabayman@gmail.com
+    orcid: "https://orcid.org/0009-0008-3217-0537"
+    affiliation: "ENSAM Meknès, Moulay Ismail University"
+repository-code: "https://github.com/kaminov-sys/pharmachain"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - blockchain
+  - ethereum
+  - smart contracts
+  - tokenization
+  - ERC-1155
+  - pharmaceutical supply chain
+  - cold chain
+  - inventory management
+  - operations research
+  - metaheuristics

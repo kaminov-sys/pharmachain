@@ -94,5 +94,7 @@ licences, listed in [`data/real/README.md`](data/real/README.md): the pharmacy s
 
 ## Citation
 
-A paper describing this work, "Compliance-Gated Tokenization and Verifiable Inventory Decisions for
-Pharmaceutical Supply Chains on Ethereum", is in preparation; the citation will be added here when it is published.
+Author: Ayman El Kaab ([ORCID 0009-0008-3217-0537](https://orcid.org/0009-0008-3217-0537)), ENSAM Meknès,
+Moulay Ismail University. To cite the software, use the "Cite this repository" button (metadata in
+[`CITATION.cff`](CITATION.cff)). A paper describing this work, "Compliance-Gated Tokenization and Verifiable Inventory
+Decisions for Pharmaceutical Supply Chains on Ethereum", is in preparation; its reference will be added here.
