@@ -94,7 +94,16 @@ licences, listed in [`data/real/README.md`](data/real/README.md): the pharmacy s
 
 ## Citation
 
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25379423.svg)](https://doi.org/10.5281/zenodo.25379423)
+[![Paper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25388066.svg)](https://doi.org/10.5281/zenodo.25388066)
+
 Author: Ayman El Kaab ([ORCID 0009-0008-3217-0537](https://orcid.org/0009-0008-3217-0537)), ENSAM Meknès,
-Moulay Ismail University. To cite the software, use the "Cite this repository" button (metadata in
-[`CITATION.cff`](CITATION.cff)). A paper describing this work, "Compliance-Gated Tokenization and Verifiable Inventory
-Decisions for Pharmaceutical Supply Chains on Ethereum", is in preparation; its reference will be added here.
+Moulay Ismail University.
+
+- Paper (preprint): A. El Kaab, "Compliance-Gated Tokenization and Verifiable Inventory Decisions for Pharmaceutical
+  Supply Chains on Ethereum," Zenodo, 2026, doi: [10.5281/zenodo.25388066](https://doi.org/10.5281/zenodo.25388066).
+- Software: A. El Kaab, "PharmaChain," version 1.0.0, Zenodo, 2026, doi:
+  [10.5281/zenodo.25379424](https://doi.org/10.5281/zenodo.25379424). The DOI
+  [10.5281/zenodo.25379423](https://doi.org/10.5281/zenodo.25379423) always resolves to the latest release.
+
+GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).

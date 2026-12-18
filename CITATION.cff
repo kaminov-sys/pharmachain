@@ -15,6 +15,14 @@ authors:
     email: elkaabayman@gmail.com
     orcid: "https://orcid.org/0009-0008-3217-0537"
     affiliation: "ENSAM Meknès, Moulay Ismail University"
+doi: 10.5281/zenodo.25379424
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25379424
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25379423
+    description: "All versions (resolves to the latest)"
 repository-code: "https://github.com/kaminov-sys/pharmachain"
 license: MIT
 version: "1.0.0"
@@ -30,3 +38,16 @@ keywords:
   - inventory management
   - operations research
   - metaheuristics
+preferred-citation:
+  type: article
+  title: "Compliance-Gated Tokenization and Verifiable Inventory Decisions for Pharmaceutical Supply Chains on Ethereum"
+  authors:
+    - given-names: Ayman
+      family-names: El Kaab
+      orcid: "https://orcid.org/0009-0008-3217-0537"
+      affiliation: "ENSAM Meknès, Moulay Ismail University"
+  doi: 10.5281/zenodo.25388066
+  publisher:
+    name: Zenodo
+  year: 2026
+  notes: "Preprint"
